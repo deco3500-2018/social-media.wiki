@@ -3,6 +3,18 @@ The purpose of this proposal is to outline the objectives to be achieved over th
 
 ## Our Team
 
+#### Phoebe Bishop
+
+#### Nicholas Quek Jia Hao
+
+#### Darren Fu
+
+[d.fu@uq.net.au](mailto:d.fu@uq.net.au)
+Bachelor of Engineering (Software) / Science (Mathematics)
+
+#### Eugene Tan
+
+
 ## Problem Space
 
 ## Intended Audience
