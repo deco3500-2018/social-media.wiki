@@ -16,7 +16,8 @@ Bachelor of Information Technology (Software Design)
 Bachelor of Engineering (Software) / Science (Mathematics)
 
 #### Eugene Tan
-
+[zhiheng.tan@uqconnect.edu.au](mailto:zhiheng.tan@uqconnect.edu.au) \
+Bachelor of Information Technology (Information Technology & User Experience)
 
 ## Problem Space
 
