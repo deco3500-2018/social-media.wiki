@@ -5,16 +5,16 @@ The purpose of this proposal is to outline the objectives to be achieved over th
 
 #### Phoebe Bishop
 [phoebebishop11@gmail.com](mailto:phoebebishop11@gmail.com)
-
 Bachelor of Multimedia Design
+
 #### Nicholas Quek Jia Hao
 [nicholasquek92@outlook.com](mailto:nicholasquek92@outlook.com)
-
 Bachelor of Information Technology (Software Design)
+
 #### Darren Fu
 [d.fu@uq.net.au](mailto:d.fu@uq.net.au)
-
 Bachelor of Engineering (Software) / Science (Mathematics)
+
 #### Eugene Tan
 
 
