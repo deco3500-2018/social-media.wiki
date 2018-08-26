@@ -4,18 +4,26 @@ The purpose of this proposal is to outline the objectives to be achieved over th
 ## Our Team
 
 #### Phoebe Bishop
+[phoebebishop11@gmail.com](mailto:phoebebishop11@gmail.com)
 
+Bachelor of Multimedia Design
 #### Nicholas Quek Jia Hao
+[nicholasquek92@outlook.com](mailto:nicholasquek92@outlook.com)
 
+Bachelor of Information Technology (Software Design)
 #### Darren Fu
-
 [d.fu@uq.net.au](mailto:d.fu@uq.net.au)
-Bachelor of Engineering (Software) / Science (Mathematics)
 
+Bachelor of Engineering (Software) / Science (Mathematics)
 #### Eugene Tan
 
 
 ## Problem Space
+
+Some potential ideas:
+* How can we reduce social media distraction from mobile phones in the workplace?
+* How can we reduce the effects of social media on sleep quality in the younger generation?
+* How can we reduce the adverse effects of social media on mental health and well-being?
 
 ## Intended Audience
 
