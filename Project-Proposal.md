@@ -6,11 +6,6 @@ The purpose of this proposal is to outline the objectives to be achieved over th
 ## Domain/Problem Space
 ***Design Opportunity & Relation to Domain Research (include Intended Audience) (split into domain space and concept)
 
-Some potential ideas: (can I remove this? Nick)
-* How can we reduce social media distraction from mobile phones in the workplace?
-* How can we reduce the effects of social media on sleep quality in the younger generation?
-* How can we reduce the adverse effects of social media on mental health and well-being?
-
 This project aims to delve into the realm of social media and explore how to strengthen friendships by creating real and meaningful connections. 
 
 Social media is highly pervasive in today’s society, with an estimated 3.2 billion users worldwide . Taking into consideration the current world population of 7.6 billion people , that outreach equates to 42% of the global population, which has been growing at a year-on-year rate of 13% . 
