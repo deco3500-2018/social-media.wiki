@@ -22,7 +22,7 @@ Bachelor of Information Technology (Information Technology & User Experience)
 ## Domain/Problem Space
 ***Design Opportunity & Relation to Domain Research (include Intended Audience) (split into domain space and concept)
 
-Some potential ideas:
+Some potential ideas: (can I remove this? Nick)
 * How can we reduce social media distraction from mobile phones in the workplace?
 * How can we reduce the effects of social media on sleep quality in the younger generation?
 * How can we reduce the adverse effects of social media on mental health and well-being?
