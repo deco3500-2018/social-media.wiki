@@ -49,3 +49,11 @@ As such, it is imperative to fortify friendships through real connections, focus
 ### Phase 4: Final Prototype
 
 ## SCORE Analysis
+
+## Reference
+1) https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/ 
+2) http://www.worldometers.info/world-population/ 
+3) https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/
+4) https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5F24EBEC0BC036A5B9AF8D4816F05E2E/S1838095617000130a.pdf/how_social_are_social_media_a_review_of_online_social_behaviour_and_connectedness.pdf 
+5) http://www.sternbergclinic.com.au/social-media-and-its-impact-on-mental-health/ 
+6) https://rampages.us/peasedn200/2015/12/01/final-inquiry-project/ 
