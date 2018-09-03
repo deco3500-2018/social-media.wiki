@@ -42,15 +42,11 @@ In this application, if friends do not stay in touch, you will receive a notific
 
 Hence, if people do not stay in touch, they will no longer be friends on the application. The application will be a supplement to a social media site like Facebook or Instagram, with the aim of developing more genuine friendships. 
 
-## Intended Audience
 
-## Design Opportunity & Relation to Domain Research
-
-## Existing Solutions & Critique
+## Design Opportunity & Relation to Domain Research (include Intended Audience) 
 
 
-
-## Plan of Work
+## Plan of Work (include timeline)
 
 ### Phase 1: Initial Requirements & Design
 
@@ -59,6 +55,10 @@ Hence, if people do not stay in touch, they will no longer be friends on the app
 ### Phase 3: Iterated Prototype
 
 ### Phase 4: Final Prototype
+
+## Existing Solutions & Critique
+
+## Member's Profile
 
 ## SCORE Analysis
 
