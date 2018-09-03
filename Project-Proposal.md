@@ -6,11 +6,9 @@ The purpose of this proposal is to outline the objectives to be achieved over th
 ## Domain/Problem Space
 ***Design Opportunity & Relation to Domain Research (include Intended Audience) (split into domain space and concept)
 
-This project aims to delve into the realm of social media and explore how to strengthen friendships by creating real and meaningful connections. 
+This project aims to delve into the realm of social media and explore how to strengthen friendships by creating real and meaningful connections.
 
-Social media is highly pervasive in today’s society, with an estimated 3.2 billion users worldwide . Taking into consideration the current world population of 7.6 billion people , that outreach equates to 42% of the global population, which has been growing at a year-on-year rate of 13% . 
-
-Research has shown that social media may be able to enhance social connectedness amongst its users, depending on how the users engage with it . However, greater social connectedness does not necessarily translate to meaningful and authentic friendships in reality. While active users of social media tend to be more sociable on a day-to-day basis , that does not negate the fact that the increased use of social media has led to reduced numbers and lower quality of face-to-face interactions .
+Social media is highly pervasive in today’s society, with an estimated 3.2 billion users worldwide ("Global Social Media Research Summary 2018", 2018). Taking into consideration the current world population of 7.6 billion people ("Current World Population", 2018), that outreach equates to 42% of the global population, which has been growing at a year-on-year rate of 13% ("Global Social Media Research Summary 2018", 2018). Research has shown that social media may be able to enhance social connectedness amongst its users, depending on how the users engage with it (Ryan, Allen, Gray, & Mclnerney, 2017). However, greater social connectedness does not necessarily translate to meaningful and authentic friendships in reality. While active users of social media tend to be more sociable on a day-to-day basis (“Social Media and its Impact on Mental Health”, 2018), that does not negate the fact that the increased use of social media has led to reduced numbers and lower quality of face-to-face interactions (“The Negative Impacts of Social Media on Face-to-Face Interactions”, 2015).
 
 As such, it is imperative to fortify friendships through real connections, focusing on the quality and depth of the friendship.
 ## Intended Audience
