@@ -19,8 +19,8 @@ Bachelor of Engineering (Software) / Science (Mathematics)
 [zhiheng.tan@uqconnect.edu.au](mailto:zhiheng.tan@uqconnect.edu.au) \
 Bachelor of Information Technology (Information Technology & User Experience)
 
-***Design Opportunity & Relation to Domain Research (include Intended Audience) (split into domain space and concept)
 ## Domain/Problem Space
+***Design Opportunity & Relation to Domain Research (include Intended Audience) (split into domain space and concept)
 
 Some potential ideas:
 * How can we reduce social media distraction from mobile phones in the workplace?
