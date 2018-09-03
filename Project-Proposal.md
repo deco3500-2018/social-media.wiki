@@ -19,7 +19,7 @@ Bachelor of Engineering (Software) / Science (Mathematics)
 [zhiheng.tan@uqconnect.edu.au](mailto:zhiheng.tan@uqconnect.edu.au) \
 Bachelor of Information Technology (Information Technology & User Experience)
 
-## Problem Space
+## Domain/Problem Space
 
 Some potential ideas:
 * How can we reduce social media distraction from mobile phones in the workplace?
@@ -34,13 +34,21 @@ Research has shown that social media may be able to enhance social connectedness
 
 As such, it is imperative to fortify friendships through real connections, focusing on the quality and depth of the friendship.
 
+## Concepts
+
+The design opportunity in mind is to create a mobile application that focuses on enhancing the quality of the friendship by promoting greater interaction offline. While social media applications supplement conventional modes of connection, they are not the most effective way to nurture friendships, which require more effort than a “like” or “comment” on a post. People would need to dedicate time and energy to cultivate real and meaningful friendships. 
+
+In this application, if friends do not stay in touch, you will receive a notification that you have not spoken to this person in a certain amount of time. After an elapsed period (e.g. one week), you will get another notification that you need to communicate with your friend, otherwise he/she would be removed from your application (i.e. “unfriended”). 
+
+Hence, if people do not stay in touch, they will no longer be friends on the application. The application will be a supplement to a social media site like Facebook or Instagram, with the aim of developing more genuine friendships. 
+
 ## Intended Audience
 
 ## Design Opportunity & Relation to Domain Research
 
 ## Existing Solutions & Critique
 
-## Initial Concepts
+
 
 ## Plan of Work
 
@@ -54,7 +62,7 @@ As such, it is imperative to fortify friendships through real connections, focus
 
 ## SCORE Analysis
 
-## Reference
+## Reference (Domain/Problem Space) 
 1) https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/ 
 2) http://www.worldometers.info/world-population/ 
 3) https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/
