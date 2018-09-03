@@ -1,23 +1,7 @@
 ## An Introduction
 The purpose of this proposal is to outline the objectives to be achieved over the course of the project.
 
-## Our Team
 
-#### Phoebe Bishop
-[phoebebishop11@gmail.com](mailto:phoebebishop11@gmail.com) \
-Bachelor of Multimedia Design
-
-#### Nicholas Quek Jia Hao
-[nicholasquek92@outlook.com](mailto:nicholasquek92@outlook.com) \
-Bachelor of Information Technology (Software Design)
-
-#### Darren Fu
-[d.fu@uq.net.au](mailto:d.fu@uq.net.au) \
-Bachelor of Engineering (Software) / Science (Mathematics)
-
-#### Eugene Tan
-[zhiheng.tan@uqconnect.edu.au](mailto:zhiheng.tan@uqconnect.edu.au) \
-Bachelor of Information Technology (Information Technology & User Experience)
 
 ## Domain/Problem Space
 ***Design Opportunity & Relation to Domain Research (include Intended Audience) (split into domain space and concept)
@@ -56,7 +40,26 @@ Hence, if people do not stay in touch, they will no longer be friends on the app
 
 ## Existing Solutions & Critique
 
-## Member's Profile
+## Our Team
+### Member's Profile (include strength, weakness and aspiration for the project)
+
+#### Phoebe Bishop
+[phoebebishop11@gmail.com](mailto:phoebebishop11@gmail.com) \
+Bachelor of Multimedia Design
+
+
+#### Nicholas Quek Jia Hao
+[nicholasquek92@outlook.com](mailto:nicholasquek92@outlook.com) \
+Bachelor of Information Technology (Software Design)
+
+#### Darren Fu
+[d.fu@uq.net.au](mailto:d.fu@uq.net.au) \
+Bachelor of Engineering (Software) / Science (Mathematics)
+
+#### Eugene Tan
+[zhiheng.tan@uqconnect.edu.au](mailto:zhiheng.tan@uqconnect.edu.au) \
+Bachelor of Information Technology (Information Technology & User Experience)
+
 
 ## SCORE Analysis
 
