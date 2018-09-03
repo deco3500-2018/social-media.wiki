@@ -69,9 +69,12 @@ Bachelor of Information Technology (Information Technology & User Experience)
 ## SCORE Analysis
 
 ## Reference (Domain/Problem Space) 
-1) https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/ 
-2) http://www.worldometers.info/world-population/ 
-3) https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/
-4) https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5F24EBEC0BC036A5B9AF8D4816F05E2E/S1838095617000130a.pdf/how_social_are_social_media_a_review_of_online_social_behaviour_and_connectedness.pdf 
-5) http://www.sternbergclinic.com.au/social-media-and-its-impact-on-mental-health/ 
-6) https://rampages.us/peasedn200/2015/12/01/final-inquiry-project/ 
+Current World Population. (2018). Retrieved from http://www.worldometers.info/world-population/
+
+Global Social Media Research Summary 2018. (2018). Retrieved from https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/
+
+Ryan, T., Allen, K., Gray, D., & McInerney, D. (2017). How Social Are Social Media? A Review of Online Social Behaviour and Connectedness. Journal of Relationships Research, 8, E8. doi:10.1017/jrr.2017.13
+
+Social Media and its Impact on Mental Health - Sternberg Clinic. (2018). Retrieved from http://www.sternbergclinic.com.au/social-media-and-its-impact-on-mental-health/
+
+The Negative Impacts of Social Media on Face-to-Face Interactions. (2015). Retrieved from https://rampages.us/peasedn200/2015/12/01/final-inquiry-project/
