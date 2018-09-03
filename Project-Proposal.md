@@ -13,6 +13,18 @@ Social media is highly pervasive in today’s society, with an estimated 3.2 bil
 Research has shown that social media may be able to enhance social connectedness amongst its users, depending on how the users engage with it . However, greater social connectedness does not necessarily translate to meaningful and authentic friendships in reality. While active users of social media tend to be more sociable on a day-to-day basis , that does not negate the fact that the increased use of social media has led to reduced numbers and lower quality of face-to-face interactions .
 
 As such, it is imperative to fortify friendships through real connections, focusing on the quality and depth of the friendship.
+## Intended Audience
+
+Age:
+* 15 - 30 year old
+
+Gender & Education:
+* Our gender focus is not discriminatory, as we aim to appeal to both Males and Females.
+* Our Target class is somewhere around middle to upper-middle class.
+* The Audience we aim to attract is people with a Senior Secondary Certificate of Education (SSCE) or higher (with the exception of those currently studying for their SSCE)
+
+Location:
+* The location we are focusing on will be very local. We want to start with people living in and around Brisbane, with the potential to branch out once we have out product ready and available.
 
 ## Concepts
 
