@@ -24,7 +24,7 @@ Gender & Education:
 Location:
 * The location we are focusing on will be very local. We want to start with people living in and around Brisbane, with the potential to branch out once we have out product ready and available.
 
-## Concepts
+## Design Opportunity / Concepts
 
 The design opportunity in mind is to create a mobile application that focuses on enhancing the quality of the friendship by promoting greater interaction offline. While social media applications supplement conventional modes of connection, they are not the most effective way to nurture friendships, which require more effort than a “like” or “comment” on a post. People would need to dedicate time and energy to cultivate real and meaningful friendships. 
 
