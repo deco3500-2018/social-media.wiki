@@ -19,6 +19,7 @@ Bachelor of Engineering (Software) / Science (Mathematics)
 [zhiheng.tan@uqconnect.edu.au](mailto:zhiheng.tan@uqconnect.edu.au) \
 Bachelor of Information Technology (Information Technology & User Experience)
 
+***Design Opportunity & Relation to Domain Research (include Intended Audience) (split into domain space and concept)
 ## Domain/Problem Space
 
 Some potential ideas:
@@ -41,9 +42,6 @@ The design opportunity in mind is to create a mobile application that focuses on
 In this application, if friends do not stay in touch, you will receive a notification that you have not spoken to this person in a certain amount of time. After an elapsed period (e.g. one week), you will get another notification that you need to communicate with your friend, otherwise he/she would be removed from your application (i.e. “unfriended”). 
 
 Hence, if people do not stay in touch, they will no longer be friends on the application. The application will be a supplement to a social media site like Facebook or Instagram, with the aim of developing more genuine friendships. 
-
-
-## Design Opportunity & Relation to Domain Research (include Intended Audience) 
 
 
 ## Plan of Work (include timeline)
