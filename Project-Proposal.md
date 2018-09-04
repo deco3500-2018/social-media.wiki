@@ -22,7 +22,7 @@ Gender & Education:
 * The Audience we aim to attract is people with a Senior Secondary Certificate of Education (SSCE) or higher (with the exception of those currently studying for their SSCE)
 
 Location:
-* The location we are focusing on will be very local. We want to start with people living in and around Brisbane, with the potential to branch out once we have out product ready and available.
+* Because of the way people use social media in different countries, we have decided to keep the product quite local. However, we will be expanding across Australia and New Zealand. Once we find the product successful, we aim to branch out and expand across to other countries including America, Canada and others English speaking countries.
 
 ## Design Opportunity / Concepts
 
