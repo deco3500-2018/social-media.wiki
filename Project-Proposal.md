@@ -35,13 +35,33 @@ Hence, if people do not stay in touch, they will no longer be friends on the app
 
 ## Plan of Work (include timeline)
 
-### Phase 1: Initial Requirements & Design
+### Phase 1: Initial Requirements & Design (Week 8)
 
-### Phase 2: First Prototype
+General Requirements: 
+- Purpose of the App
+- Problems that the App will solve
+- Functionality of App
+- App features
+- Goals of Prototype
 
-### Phase 2: Prototype Evaluation
+Technical Requirements:
+- The platform of the App (iOS, Android, both)
+- Database/ Server needed
+- Maintenance needs and support for the App
+- API documentation
 
-### Phase 3: Iteration and Evaluation of Prototype
+For this phase, a clear idea of initial concept will be laid down to mention the intention of the application and what it will do to help solve the real world problem. With the domain research and problem space being identified, we can start with a low fidelity prototype which can be a proper paper protytpe or sketches to have a general idea of how the design will look like. 
+
+### Phase 2: First Prototype (Week 10)
+
+With Iteration of the Low Fidelity Protype, we can then start with the first prototype (Medium Fidelity Prototype) by using an appropriate platform/architecture (InvisionApp) for the App.
+
+### Phase 2: Prototype Evaluation (Week 10)
+
+1. Testing: An evaluation protocol needs to be developed to test the medium fidelity prototype. Not only does this protocol evaluate our initial concept and system requirements but it also gathers basic information about testers to ensure they represent our target audience. 
+
+### Phase 3: Iteration of Prototype (Week 11)
+
 
 ### Phase 4: Final Prototype 
 
