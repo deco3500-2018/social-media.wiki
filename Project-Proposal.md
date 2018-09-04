@@ -39,9 +39,11 @@ Hence, if people do not stay in touch, they will no longer be friends on the app
 
 ### Phase 2: First Prototype
 
-### Phase 3: Iterated Prototype
+### Phase 2: Prototype Evaluation
 
-### Phase 4: Final Prototype
+### Phase 3: Iteration and Evaluation of Prototype
+
+### Phase 4: Final Prototype 
 
 ## Existing Solutions & Critique
 
