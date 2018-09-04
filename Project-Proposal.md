@@ -35,7 +35,7 @@ Hence, if people do not stay in touch, they will no longer be friends on the app
 
 ## Plan of Work (include timeline)
 
-### Phase 1: Initial Requirements & Design (Week 8)
+#### Phase 1: Initial Requirements & Design (Week 8)
 
 General Requirements: 
 - Purpose of the App
@@ -56,7 +56,7 @@ For this phase, a clear idea of initial concept will be laid down to mention the
 
 With Iteration of the Low Fidelity Prototype, we can then start with the first prototype (Medium Fidelity Prototype) by using an appropriate platform/architecture (InvisionApp) for the App.
 
-### Phase 2: Prototype Evaluation (Week 10)
+#### Phase 2: Prototype Evaluation (Week 10)
 
 1. Testing: An evaluation protocol needs to be developed to test the medium fidelity prototype. Not only does this protocol evaluate our initial concept and system requirements but it also gathers basic information about testers to ensure they represent our target audience. 
 
@@ -64,13 +64,13 @@ With Iteration of the Low Fidelity Prototype, we can then start with the first p
 
 3. Data analysis: Compare User feedback on UX with UX Goals and refining the conceptual model. 
 
-### Phase 3: Iteration of prototype and Heuristic Evaluation (Week 11)
+#### Phase 3: Iteration of prototype and Heuristic Evaluation (Week 11)
 
 1. Iteration: After refining the documents part (UX Goals and conceptual model), using the feedback given to iterate the prototype. 
 
 2. Heuristic Evaluation: "Experts" analyse and interface with respect to a set of criteria of the Application. It determines whether an application/interface meets a minimum standard of usability. Experts are expected to evaluate the application using 10 or 11 heuristics distilled from an empirical analysis of 249 classed of usability problems.
 
-### Phase 4: Final Prototype (Week 12 & Week 13)
+#### Phase 4: Final Prototype (Week 12 & Week 13)
 
 After the evaluation, a final prototype will be created based on the walkthrough and feedback by "experts" 
 
