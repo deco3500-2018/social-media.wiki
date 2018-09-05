@@ -17,16 +17,11 @@ Social media is highly pervasive in today’s society, with an estimated 3.2 bil
 As such, it is imperative to fortify friendships through real connections, focusing on the quality and depth of the friendship.
 ## Intended Audience
 
-Age:
-* 15 - 30 year old
+Thanks to social media, anyone, from any age, can used social media platforms, with just the simple click of a button. However, for our project, we are aiming to narrow down our target audience to teenagers, and young adults between the ages of 15 - 25 years old. The reason we have chosen to focus on this age group, is because teenager, and people in their early 20's are just beginning to find out who they are and what type of person they want to be. Now a days, with the social media being the main platform of how people share, and show their lives, it has been apparent that sharing everything online doesn't always have a positive feedback. With our project, we aim to reduce the negative aspects associated with online sharing, to help let young adults and adolescents enjoy more of their youth.
 
-Gender & Education:
-* Our gender focus is not discriminatory, as we aim to appeal to both Males and Females.
-* Our Target class is somewhere around middle to upper-middle class.
-* The Audience we aim to attract is people with a Senior Secondary Certificate of Education (SSCE) or higher (with the exception of those currently studying for their SSCE)
+As our project proposal is heavily based online, we have decided to make our project non discriminatory when it comes to gender. We have also decided to target our audience toward people around the middle to upper-middle class demographic. We believe that this is a very common ground, which we can use to our advantage when studying, surveying and interviewing people for our project. The audience we aim to attract in regards to our project, are people with a senior Secondary Certificate of Education (SSCE) or higher ( with the exception of those currently studying for their SSCE).
 
-Location:
-* Because of the way people use social media in different countries, we have decided to keep the product quite local. However, we will be expanding across Australia and New Zealand. Once we find the product successful, we aim to branch out and expand across to other countries including America, Canada and others English speaking countries.
+In regards to location, because of the way people use social media in different countries, we have decided to keep the product quite local. However, we will be expanding across Australia and New Zealand. Once we find the product successful, we aim to branch out and expand across to other countries including America, Canada and others English speaking countries.
 
 ## Design Opportunity / Concepts
 
