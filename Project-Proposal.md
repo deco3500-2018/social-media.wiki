@@ -8,7 +8,7 @@ The purpose of this proposal is to outline the objectives to be achieved over th
 ### Domain
 Social media and its impact on well-being
 ### Problem Space
-Having too many 'friends' on social media
+Having too many 'friends' on social media (Lorna mentioned we could narrow it down to the negative behaviors of this)
 
 
 This project aims to delve into the realm of social media and explore how to strengthen friendships by creating real and meaningful connections.
