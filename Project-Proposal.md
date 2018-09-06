@@ -103,7 +103,11 @@ Bachelor of Information Technology (Information Technology & User Experience)
 ## Reference (Domain/Problem Space) 
 Current World Population. (2018). Retrieved from http://www.worldometers.info/world-population/
 
+Dronen, S. O. (2014). How private social media use at work affects work performance. Retrieved from https://www.uib.no/en/news/82649/how-private-social-media-use-work-affects-work-performance
+
 Global Social Media Research Summary 2018. (2018). Retrieved from https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/
+
+Mastrodicasa, J., & Metellus, P. (2013). The Impact of Social Media on College Students. Journal of College and Character,14(1), 21-30. Retrieved from https://www.tandfonline.com/doi/pdf/10.1515/jcc-2013-0004
 
 Ryan, T., Allen, K., Gray, D., & McInerney, D. (2017). How Social Are Social Media? A Review of Online Social Behaviour and Connectedness. Journal of Relationships Research, 8, E8. doi:10.1017/jrr.2017.13
 
