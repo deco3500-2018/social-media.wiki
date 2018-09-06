@@ -1,5 +1,7 @@
-## An Introduction
-The purpose of this proposal is to outline the objectives to be achieved over the course of the project. The project is about the findings of social media and the impacts of using it. By the end of the semester, we aim to have at least a full prototype of the solution whether if it is a mobile application, physical set-up or more. 
+## Introduction
+Social media and its associated mental health effects is a major topic of concern and discussion at the moment. Especially among the age group of younger adults, people are worried that they spend too much time using social media. Both studies and individual reports have shown that extended use may lead to feelings of loneliness and depression, the exact feelings that connecting with others should reduce. The project proposed in this document aims to explore this problem space, and will detail the problem which exists and the design opportunity which may be taken advantage of. An outline will be made of initial concepts could be explored, and how these could be looked at over the second half of DECO3500.
+
+By the end of the semester, our team aims to have gained a strong understanding around the problem of social media overuse and associated mental health effects. We also hope to have developed a working and presentable prototype which demonstrates a solution for helping yound adults deal with being overwhelmed by social media. This could come in the form of a web/mobile application, or follow some other interaction paradigm such as tangible or persuasive computing.
 
 ## Domain/Problem Space
 ### Domain
