@@ -13,15 +13,19 @@ From the initial research conducted, it has been shown that use of social networ
 
 With an estimated number of 3.2 billion social network users worldwide, there is no doubt that this is a big problem effecting the people of our society.("Global Social Media Research Summary 2018", 2018) In other words, social media has a reach of 42% of the global population, and is growing in impact at a year-on-year rate of 13%. ("Current World Population", 2018) ("Global Social Media Research Summary 2018", 2018) Among young adults, research has found that 90% of college students have used Facebook, and that 97% of them check it daily with an average browsing time of 1 hour and 40 minutes (Mastrodicasa & Metellus, 2013).
 
+While social network users tend to be more well connected, greater social connectedness also doesn't necessarily translate into meaningful and authentic friendships in reality. (Ryan, Allen, Gray, & Mclnerney, 2017) Social network use has also been shown to reduce numbers and lower quality of face-to-face interactions overall. (“The Negative Impacts of Social Media on Face-to-Face Interactions”, 2015)
 
+On the other hand, prior research conducted before the beginning of the project also showed that there are undeniably 'good' aspects to use of social media. These are features that contribute positively to well-being, and include:
 
+* Sharing feelings and stories
+* Learning and understanding the self through writing and self expression
+* Finding out about real life events, leading to 'traditional' social interaction
+* Building friendships
+* Learning about the surrounding world for young adolescents
 
+Further research has also shown that between those who use Facebook and those who do not, Facebook users have higher values of social support, life satisfaction and subjective happiness while non-users have significantly higher values of depression symptoms. (Brailovskaia, 2016)
 
-Research has also shown that social media may be able to enhance social connectedness amongst its users, depending on how the users engage with it (Ryan, Allen, Gray, & Mclnerney, 2017). 
-
-Greater social connectedness doesn't necessarily translate into meaningful and authentic friendships in reality. While active users of social media tend to be more sociable on a day-to-day basis (“Social Media and its Impact on Mental Health”, 2018), that does not negate the fact that the increased use of social media has led to reduced numbers and lower quality of face-to-face interactions (“The Negative Impacts of Social Media on Face-to-Face Interactions”, 2015).
-
-As such, it is imperative to fortify friendships through real connections, focusing on the quality and depth of the friendship.
+Overall, social networks may be looked at as a double edged sword for teens and young adults. Among other things, they are a source of anxiety and concern for self-image, but also a method through which they can build friendships, express themselves and learn.
 ## Intended Audience
 
 Thanks to social media, anyone, from any age, can use social media platforms, with just the simple click of a button. However, for our project, we are aiming to narrow down our target audience to teenagers, and young adults between the ages of 15 - 25 years old. The reason we have chosen to focus on this age group is that teenager and people in their early 20's are just beginning to find out who they are and what type of person they want to be. Nowadays, with the social media being the main platform of how people share and show their lives, it has been apparent that sharing everything online doesn't always have a positive feedback. With our project, we aim to reduce the negative aspects associated with online sharing, to help let young adults and adolescents enjoy more of their youth.
