@@ -4,11 +4,11 @@ The purpose of this proposal is to outline the objectives to be achieved over th
 
 
 ## Domain/Problem Space
-***Design Opportunity & Relation to Domain Research (include Intended Audience) (split into domain space and concept)
 ### Domain
 Social media and its impact on well-being
 ### Problem Space
 Superficial friendships among social media friends and negative impact on users
+
 
 This project aims to delve into the domain of social media and its effects on users’ lives. Specifically, we will be exploring the problem space of the negative impact of social media on friendships.
 
