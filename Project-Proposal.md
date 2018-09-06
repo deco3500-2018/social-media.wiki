@@ -4,8 +4,10 @@ Social media and its associated mental health effects is a major topic of concer
 By the end of the semester, our team aims to have gained a strong understanding around the problem of social media overuse and associated mental health effects. We also hope to have developed a working and presentable prototype which demonstrates a solution for helping yound adults deal with being overwhelmed by social media. This could come in the form of a web/mobile application, or follow some other interaction paradigm such as tangible or persuasive computing.
 
 ## Domain/Problem Space
+
 ### Domain
-Social media and its impact on well-being
+The domain we will be looking into is ** reducing the negative effects in emotion and well-being that are created from use of social media**.
+
 ### Problem Space
 Superficial friendships among social media friends and negative impact on users
 
