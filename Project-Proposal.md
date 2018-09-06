@@ -46,7 +46,7 @@ In attempting to find existing solutions, many articles were found on popular we
 
 UNFOLLOW EVERYTHING
 
-![#StatusOfMind Report Cover](https://www.rsph.org.uk/uploads/assets/derivatives/featuredpanelimage_852bc4924d42a7dc79b182d4b566e15c/f031018f-3134-4da1-91b802d2889fa67d.jpg)
+![#StatusOfMind Report Cover](https://www.rsph.org.uk/uploads/assets/derivatives/featuredpanelimage_852bc4924d42a7dc79b182d4b566e15c/f031018f-3134-4da1-91b802d2889fa67d.jpg =200px)
 
 The Royal Society for Public Health from the UK has a social media campaign for raising awareness about social media called #StatusOfMind, which is backed by a report many articles detailing their discovered adverse effects of social media. More recently, they have also been running a ScrollFreeSeptember campaign, which encourages youth to turn off social media over the month of September.
 
