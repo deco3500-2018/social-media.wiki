@@ -34,6 +34,23 @@ As our project proposal is heavily based online, we have decided to make our pro
 
 In regards to location, because of the way people use social media in different countries, we have decided to keep the product quite local. However, we will be expanding across Australia and New Zealand. Once we find the product successful, we aim to branch out and expand across to other countries including America, Canada and others English speaking countries.
 
+## Existing Solutions & Critique
+The main existing solutions towards the negative effects of well being by social media are in education and campaigns which spread awareness. 
+
+In attempting to find existing solutions, many articles were found on popular websites detailing how and why users should detach their lives from social media. Some of these are linked below:
+
+* 
+*
+*
+*
+*
+
+UNFOLLOW EVERYTHING
+
+The Royal Society for Public Health from the UK has a social media campaign for raising awareness about social media called #StatusOfMind, which is backed by a report many articles detailing their discovered adverse effects of social media. More recently, they have also been running a ScrollFreeSeptember campaign, which encourages youth to turn off social media over the month of September.
+
+In products (either software or physical) addressing the problem space, very little was found. The only solution found was DistractaGone, a box which can lock smartphones for a set amount of time.
+
 ## Design Opportunity / Concepts
 
 The design opportunity in mind is to enhance the quality of the friendship by promoting greater interaction offline – one such possibility is through a mobile application.
@@ -85,8 +102,6 @@ With Iteration of the Low Fidelity Prototype, we can then start with the first p
 #### Phase 5: Final Prototype (Week 12 & Week 13)
 
 After the evaluation, a final prototype will be created based on the walkthrough and feedback by "experts" 
-
-## Existing Solutions & Critique
 
 ## Our Team
 ### Member's Profile (include strength, weakness and aspiration for the project)
@@ -147,7 +162,7 @@ We aspire to develop a functional prototype which serves as a potential solution
 - Appropriate
 - Integrated
 
-## Reference (Domain/Problem Space) 
+## References (Domain/Problem Space) 
 Current World Population. (2018). Retrieved from http://www.worldometers.info/world-population/
 
 Dronen, S. O. (2014). How private social media use at work affects work performance. Retrieved from https://www.uib.no/en/news/82649/how-private-social-media-use-work-affects-work-performance
