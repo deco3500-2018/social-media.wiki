@@ -27,11 +27,13 @@ In regards to location, because of the way people use social media in different 
 
 ## Design Opportunity / Concepts
 
-The design opportunity in mind is to create a mobile application that focuses on enhancing the quality of the friendship by promoting greater interaction offline. While social media applications supplement conventional modes of connection, they are not the most effective way to nurture friendships, which require more effort than a “like” or “comment” on a post. People would need to dedicate time and energy to cultivate real and meaningful friendships. 
+The design opportunity in mind is to enhance the quality of the friendship by promoting greater interaction offline – one such possibility is through a mobile application.
 
-In this application, if friends do not stay in touch, you will receive a notification that you have not spoken to this person in a certain amount of time. After an elapsed period (e.g. one week), you will get another notification that you need to communicate with your friend, otherwise he/she would be removed from your application (i.e. “unfriended”). 
+While social media applications supplement conventional modes of connection, they are not the most effective way to nurture friendships, which require more effort than a “like” or “comment” on a post. People would need to dedicate time and energy to cultivate real and meaningful friendships.
 
-Hence, if people do not stay in touch, they will no longer be friends on the application. The application will be a supplement to a social media site like Facebook or Instagram, with the aim of developing more genuine friendships. 
+In this application, if friends do not stay in touch, you will receive a notification that you have not spoken to this person in a certain amount of time. After an elapsed period (e.g. one week), you will get another notification that you need to communicate with your friend, otherwise he/she would be removed from your application (i.e. “unfriended”).
+
+Hence, if people do not stay in touch, they will no longer be friends on the application. The application will be a supplement to a social media site like Facebook or Instagram, with the aim of developing more genuine friendships.
 
 
 ## Plan of Work (include timeline)
