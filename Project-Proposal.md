@@ -99,6 +99,14 @@ Bachelor of Engineering (Software) / Science (Mathematics)
 [zhiheng.tan@uqconnect.edu.au](mailto:zhiheng.tan@uqconnect.edu.au) \
 Bachelor of Information Technology (Information Technology & User Experience)
 
+###Strengths
+Front-end Developers, UI/UX Design, Research
+
+###Weaknesses
+Combining the ideas that we have into something new
+
+###Aspirations
+Functioning prototype, which provides a potential solution for the problem space we have chosen to look at
 
 ## SCORE Analysis
 
