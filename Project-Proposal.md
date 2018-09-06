@@ -50,6 +50,8 @@ UNFOLLOW EVERYTHING
 
 The Royal Society for Public Health from the UK has a social media campaign for raising awareness about social media called #StatusOfMind, which is backed by a report many articles detailing their discovered adverse effects of social media. More recently, they have also been running a ScrollFreeSeptember campaign, which encourages youth to turn off social media over the month of September.
 
+![DistractaGone smartphone locker](https://ph-files.imgix.net/99cacdbb-920c-4427-9db2-72158e21362d?auto=format&auto=compress&codec=mozjpeg&cs=strip)
+
 In products (either software or physical) addressing the problem space, very little was found. The only solution found was DistractaGone, a box which can lock smartphones for a set amount of time.
 
 ## Design Opportunity / Concepts
