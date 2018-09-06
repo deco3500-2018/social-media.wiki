@@ -9,14 +9,17 @@ By the end of the semester, our team aims to have gained a strong understanding 
 The domain we will be looking into is *reducing the negative effects in emotion and well-being that are created from use of social media*.
 
 ### Problem Space
-Superficial friendships among social media friends and negative impact on users
+From the initial research conducted, it has been shown that use of social networks such as Facebook, Instagram and Snapchat can lead to reductions in well-being related to lowered self confidence and life satisfaction, feelings of exclusion, anxiety, lowered self-awareness, depression and loneliness. It is commonly understood that these effects arise from users comparing themselves with others, leading to social media platforms becoming a 'competition' for beauty and self-image.
+
+With an estimated number of 3.2 billion social network users worldwide, there is no doubt that this is a big problem effecting the people of our society.("Global Social Media Research Summary 2018", 2018) In other words, social media has a reach of 42% of the global population, and is growing in impact at a year-on-year rate of 13%. ("Current World Population", 2018) ("Global Social Media Research Summary 2018", 2018) Among young adults, research has found that 90% of college students have used Facebook, and that 97% of them check it daily with an average browsing time of 1 hour and 40 minutes (Mastrodicasa & Metellus, 2013).
 
 
-This project aims to delve into the domain of social media and its effects on users’ lives. Specifically, we will be exploring the problem space of the negative impact of social media on friendships.
 
-Social media is highly pervasive in today’s society, with an estimated 3.2 billion users worldwide ("Global Social Media Research Summary 2018", 2018). Taking into consideration the current world population of 7.6 billion people ("Current World Population", 2018), that outreach equates to 42% of the global population, which has been growing at a year-on-year rate of 13% ("Global Social Media Research Summary 2018", 2018). This is further substantiated by a study conducted by the University of Bergen, which found that 4 out of 5 employees utilised social media for private purposes during working hours (Dronen, 2014). Another article highlighted the popularity of social media amongst students, with 90% of college students have used Facebook and 97% of them checking it daily for a total browsing time of 1 hour and 40 minutes (Mastrodicasa & Metellus, 2013). All these studies and figures collectively certify the vast outreach of social media across different demographic profiles.
 
-Research has also shown that social media may be able to enhance social connectedness amongst its users, depending on how the users engage with it (Ryan, Allen, Gray, & Mclnerney, 2017). However, greater social connectedness does not necessarily translate into meaningful and authentic friendships in reality. While active users of social media tend to be more sociable on a day-to-day basis (“Social Media and its Impact on Mental Health”, 2018), that does not negate the fact that the increased use of social media has led to reduced numbers and lower quality of face-to-face interactions (“The Negative Impacts of Social Media on Face-to-Face Interactions”, 2015).
+
+Research has also shown that social media may be able to enhance social connectedness amongst its users, depending on how the users engage with it (Ryan, Allen, Gray, & Mclnerney, 2017). 
+
+Greater social connectedness doesn't necessarily translate into meaningful and authentic friendships in reality. While active users of social media tend to be more sociable on a day-to-day basis (“Social Media and its Impact on Mental Health”, 2018), that does not negate the fact that the increased use of social media has led to reduced numbers and lower quality of face-to-face interactions (“The Negative Impacts of Social Media on Face-to-Face Interactions”, 2015).
 
 As such, it is imperative to fortify friendships through real connections, focusing on the quality and depth of the friendship.
 ## Intended Audience
