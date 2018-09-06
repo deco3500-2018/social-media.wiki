@@ -100,13 +100,15 @@ Bachelor of Engineering (Software) / Science (Mathematics)
 Bachelor of Information Technology (Information Technology & User Experience)
 
 ### Our Strengths
-Front-end Developers, UI/UX Design, Research
+As our group comprises of mainly front-end developers, our strengths lie primarily in user interface and user experience design, coupled with strong research skills.
 
 ### Our Weaknesses
-Combining the ideas that we have into something new
+Our homogeneity in skill sets could be potential weakness, especially if we encounter challenges in other areas such as back-end development.
+
+Apart from that, we could face difficulties amalgamating our ideas and reaching a consensus on the final product.
 
 ### Aspirations
-Functioning prototype, which provides a potential solution for the problem space we have chosen to look at
+We aspire to develop a functional prototype which serves as a potential solution for the problem space we have identified.
 
 ## SCORE Analysis
 
