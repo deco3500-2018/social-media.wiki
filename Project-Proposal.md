@@ -6,7 +6,7 @@ By the end of the semester, our team aims to have gained a strong understanding 
 ## Domain/Problem Space
 
 ### Domain
-The domain we will be looking into is ** reducing the negative effects in emotion and well-being that are created from use of social media**.
+The domain we will be looking into is *reducing the negative effects in emotion and well-being that are created from use of social media*.
 
 ### Problem Space
 Superficial friendships among social media friends and negative impact on users
