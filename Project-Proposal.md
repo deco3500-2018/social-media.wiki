@@ -39,11 +39,10 @@ The main existing solutions towards the negative effects of well being by social
 
 In attempting to find existing solutions, many articles were found on popular websites detailing how and why users should detach their lives from social media. Some of these are linked below:
 
-* 
-*
-*
-*
-*
+* [5 Reasons Why You Should Start Deleting Facebook Friends | MakeUseOf](https://www.makeuseof.com/tag/5-reasons-start-deleting-facebook-friends/)
+* [Can Deleting Facebook Friends Improve Your Life? | Psychology Today](https://www.psychologytoday.com/au/blog/millennial-media/201108/can-deleting-facebook-friends-improve-your-life)
+* [Unfollowing all my Facebook friends | Damián Le Nouaille, Medium](https://medium.com/@damln/unfollowing-all-my-facebook-friends-part-1-730ae3bc2de3)
+* [Smartphones are driving us to distraction. Here’s help. | ComputerWorld](https://www.computerworld.com/article/3233286/smartphones/smartphones-are-driving-us-to-distraction-here-s-help.html)
 
 UNFOLLOW EVERYTHING
 
