@@ -110,6 +110,32 @@ Functioning prototype, which provides a potential solution for the problem space
 
 ## SCORE Analysis
 
+**S**trengths 
+- Helping people to keep in touch with long-lost friends 
+- Proposal document is ready for the next step of project
+- Team members has great skills on User Experience, Design and willing to take the challenge to work on new things.
+- If it is going to be a mobile app, tools are ready (InvisionApp) and most of the members have experienced it. 
+
+**C**hallenges
+- To be as original as it is (Many could have come across this problem and has solutions for it. 
+- How we use existing solutions and come up with a better one is a greater challenge. 
+- Most of us are designers so it takes time to develop something. 
+
+**O**ptions
+- Opportunity to improve communication world wide
+- Trade-off between modelling everything and getting things done
+
+**R**esponses
+- A probable new solution 
+- New knowledege from the whole project whether it is a success or failure, going through the process of it can be meaningful. 
+
+**E**ffectiveness
+- Efficient
+- Reliable
+- Elegant
+- Appropriate
+- Integrated
+
 ## Reference (Domain/Problem Space) 
 Current World Population. (2018). Retrieved from http://www.worldometers.info/world-population/
 
