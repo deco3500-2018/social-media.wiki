@@ -89,6 +89,9 @@ An idea similar to the orb is a social media "score", which aggregates factors s
 
 ## Plan of Work (include timeline)
 
+
+
+If we are heading onto making an App, the below five phases can be useful for us to implement. 
 #### Phase 1: Initial Requirements & Design (Week 8)
 
 General Requirements: 
