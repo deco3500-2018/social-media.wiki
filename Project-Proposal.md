@@ -154,6 +154,8 @@ We aspire to develop a functional prototype which serves as a potential solution
 
 ## SCORE Analysis
 
+![SCORE diagram](https://github.com/deco3500-2018/social-media/blob/master/SCORE.png)
+
 **S**trengths 
 - Helping people to keep in touch with long-lost friends 
 - Proposal document is ready for the next step of project
