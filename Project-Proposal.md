@@ -67,7 +67,7 @@ In products (either software or physical) addressing the problem space, very lit
 
 ## Design Opportunity / Concepts
 
-The design opportunity of this project is to enhance the quality of time on social media for young adults by encouraging activities which provide a boost in well-being while discouraging activities which are known to be negative. More specifically, we want to encourage aspects of social media such as direct communication with peers, building close friendships, expression of self and discovery of real-life events while discouraging comparison of self with others and concerns about self-image.
+The design opportunity of this project is to enhance the quality of time on social media for young adults by encouraging activites which provide a boost in well-being while discouraging activities which are known to be negative. More specifically, we want to encourage aspects of social media such as direct communication with peers, building close friendships, expression of self and discovery of real life events while discouraging comparison of self with others and concerns about self image.
 
 As no existing solutions to the problem space were found which used technology to warn and persuade users, this will be an interesting design opportunity to explore. The final presented solution may come in the form of a mobile application, web application or tangible computing device and may use persuasive computing ideas to change behaviour.
 
@@ -75,17 +75,29 @@ Some initial concepts that we want to explore are outlined below:
 
 #### Unfriend
 
-This is a mobile application which intends to sit on users smartphones alongside Facebook, Instagram and Snapchat. The idea will be to monitor a user's interaction with others on each social network and determine the 'friends' a user has which they haven't interacted with in a while. This could be done through either monitoring of the smartphone, or by taking data from the APIs of each social media platform. If a friend hasn't been interacting with the user at all, the user will be alerted (e.g. notification). After some elapsed period, the user will be alerted again. If there continues to be no interaction between the two people, the application will unfriend or unfollow that person.
+This is a mobile application which intends to sit on users smartphones alongside Facebook, Instagram and Snapchat. The idea will be to monitor a user's interaction with others on each social network and determine the 'friends' a user has which they haven't interacted with for a while. This could be done through monitoring of the smartphone, or by taking data from the APIs of each social media platform. If a friend hasn't been interacting with the user for a long time, the user will be alerted (e.g. notification). After some elapsed period, the user will be alerted again. If there continues to be no interaction between the two people, the application will unfriend or unfollow that person.
 
 By providing users with alerts, the application encourages interaction between friends who haven't communicated in a long time. As friends which don't communicate at all will automatically be removed from the user's social networks, users of the application will tend to follow fewer people, and only receive updates on their feed about people that they know well.
 
-#### Social Media Health Orb
+#### Social media health orb
 
-This is a tangible computing solution which is a colour changing orb which may sit somewhere in a user's home or be taken around with them. The orb should then show either positive (green, blue, yellow) or negative (red, orange, black) colours based on the monitored social media habits of the user. The orb aims to subtly remind users whether they are spending too much time browsing through others' profiles and whether they may be spending too little time directly communicating with others. A web application may also accompany the orb, which can provide a more detailed breakdown of how the user can adjust their behaviour to maximise well-being.
+This is a tangible computing solution which is a colour changing orb that may sit somewhere in a user's home or be taken around with them. The orb should show either positive (green, blue, yellow) or negative (red, orange, black) colours based on the monitored social media habits of the user. The orb aims to subtly remind users whether they are spending too much time browsing through others' profiles, and whether they may be spending too little time directly communicating with others. A web application may also accompany the orb, which can provide a more detailed breakdown of how the user can adjust their behaviour to maximise well-being.
 
-#### Social Networking Score
+#### Social networking score
 
-An idea similar to the orb is a social media "score", which aggregates factors such as time spent scrolling feeds, types of the content looked at, the frequency of direct conversations and intimacy of conversations to summarise whether a user's behaviours may be contributing positively or negatively to their well-being. This qualifies the process of changing habits on social media towards more healthy ones and rewards users for it. This score could be presented in a variety of forms, including a mobile app, web application, or a tangible 'scoreboard' which the user might take with them. The score is not shown to others as a comparison is not the goal.
+An idea similar to the orb is a social media "score", which aggregates factors such as time spent scrolling feeds, types of content looked at, frequency of direct conversations and intimacy of conversations to summarise whether a user's behaviours may be contributing positively or negatively to their well-being. This gamifies the process of changing habits on social media towards more healthy ones, and rewards users for it. This score could be presented in a variety of forms, including a mobile app, web application, or a tangible 'scoreboard' which the user might take with them. The score is not shown to others as comparison is not the goal.
+
+#### Warning before people follow
+
+One way to help prevent social networking users from polluting their feeds with posts that make them feel jealous or annoyed would be to help them make decisions on whether they should follow a person or not. This could be done by creating a tool which analyses how often a person posts and the general content of those posts. The user can then be provided with some rating. This tool could also be used on people that the user is already following to help them optimise their Facebook or Instagram feed.
+
+#### Stay in touch
+
+Another way to encourage strong direct contact between people on social media networks is to provide a service which lets users promise each other to 'stay in touch'. While this is a commonly used phrase which is most of the time well intentioned, people often forget to stay in contact after months or years, and lose a close contact. In order to use the service, both sides would need to agree to keep the promise. After a random time of no communication (months or years), the service would alert both users of the promise they had made earlier. Both users should be made aware that the opposite side has been alerted. Over time, the objective of this service is to have social network users staying in touch with more and more friends. This direct communication could then become a healthier and more engaging alternative to browsing social media. This service could be a web application, a tangible device or integrated into messaging services already in use.
+
+#### Response reminder
+
+A further idea which stemmed from 'Stay in touch' is a simple reminder service which can remind users to respond to messages which they may have been too busy to respond to earlier. This can help further conversation and communication, but keep users more engaged with what their friends are saying.
 
 ## Plan of Work 
 
