@@ -137,6 +137,7 @@ General Requirements:
 - Functionality of concept
 - Concept features
 - Goals of prototype
+- Usability system requirements
 
 Technical Requirements:
 - The platform of the choice
@@ -146,11 +147,18 @@ Technical Requirements:
 
 The main purpose of deciding these requirements will be to cement the ideas that will be pursued over the rest of the course. For the technical requirements, consideration should be made for the time available also be justifiable by the domain research or data collected.
 
-#### Phase 2: First Prototype (Week 10)
+#### Phase 2: First Prototype & Evaluation (Week 10)
 
-With Iteration of the Low Fidelity Prototype, we can then start with the first prototype (Medium Fidelity Prototype) by using an appropriate platform/architecture (InvisionApp) for the App.
+Low fidelity prototypes should be created for each of the three chosen concepts from the previous phase. These prototypes should demonstrate the core idea of the concept, and estimate how the goal of the concept may be achieved using the chosen platform.
 
-#### Phase 3: Prototype Evaluation (Week 10)
+Each prototype should then be discussed with a variety of people within the target audience to evaluate whether it may be a feasible solution to the problem. Majors questions at this point may be:
+
+ * Would the target audience be willing to try out the prototype?
+ * Is the prototype a concept that the target audience can integrate into their daily lives? Why or why not?
+ * What is the usability of the prototype?
+ * Are there any major identifiable issues?
+
+In terms of usability, the following should also be done.
 
 1. Testing: An evaluation protocol needs to be developed to test the medium fidelity prototype. Not only does this protocol evaluate our initial concept and system requirements but it also gathers basic information about testers to ensure they represent our target audience. 
 
@@ -158,15 +166,27 @@ With Iteration of the Low Fidelity Prototype, we can then start with the first p
 
 3. Data analysis: Compare User feedback on UX with UX Goals and refining the conceptual model. 
 
-#### Phase 4: Iteration of prototype and Heuristic Evaluation (Week 11)
+At the end of this phase, one of the chosen concepts should be picked to progress onto the next phase. This may be based on the success of the low fidelity prototype during interviews and testing, or the concept which the team would be most interested in pursuing.
 
-1. Iteration: After refining the documents part (UX Goals and conceptual model), using the feedback given to iterate the prototype. 
+Time permitting, development should be started on the concept of choice.
 
-2. Heuristic Evaluation: "Experts" analyse and interface with respect to a set of criteria of the Application. It determines whether an application/interface meets a minimum standard of usability. Experts are expected to evaluate the application using 10 or 11 heuristics distilled from an empirical analysis of 249 classed of usability problems.
+#### Phase 3: Iteration of prototype and Heuristic Evaluation (Week 11)
 
-#### Phase 5: Final Prototype (Week 12 & Week 13)
+The goal of this phase will be to create an initial working version of the chosen concept from the previous phase. The technical requirements from Phase 1 should be revised based on any new information. This medium to high fidelity prototype should be based on the low fidelity prototype from Phase 2, incorporate any changes required learned from showing the prototype to the target audience.
 
-After the evaluation, a final prototype will be created based on the walkthrough and feedback by "experts" 
+Details of how this phase should be carried out will depend on the concept chosen.
+
+Once the application has gotten to a point where it largely fulfils the goals of the concept, a heuristic evaluation should be completed to identify any usability problems that should be resolved for the final prototype.
+
+"Experts" will be chosen to analyse and assess the prototype with respect to a set of criteria for the concept. It determined whether the prototype meets a minimum standard of usability. Experts will be expected to evaluate the application using 10 or 11 heuristics distilled from an empirical analysis of 249 classes of usability problems.
+
+#### Phase 4: Final Prototype (Week 12 & Week 13)
+
+Time should be spent in this phase on refining the initial version devloped in the previous phase. This should be based on the heuristic evaluation completed, and may also include the addition of extra features time permitting.
+
+The prototype should be polished to a level where it may be brought to the showcase.
+
+Concurrently, to evaluate the effectiveness of the solution created, a version of the prototype from early in this phase should be given to users to try out. Users should be given a week or more to try out the prototype. To track feedback on the prototype as this happens, they will be asked to report back on what has happened each day. At the end of the testing period, interviews should be conducted to gather information on how users responded to the prototype.
 
 ## Our Team
 ### Member's Profile (include strength, weakness and aspiration for the project)
