@@ -35,7 +35,8 @@ As our project proposal is heavily based online, we have decided to make our pro
 In regards to location, because of the way people use social media in different countries, we have decided to keep the product quite local. However, we will be expanding across Australia and New Zealand. Once we find the product successful, we aim to branch out and expand across to other countries including America, Canada and others English speaking countries.
 
 ## Existing Solutions & Critique
-The main existing solutions towards the negative effects of well being by social media are in education and campaigns which spread awareness. 
+### Articles
+The main existing solutions towards the negative effects of well-being by social media are in education and campaigns which spread awareness. 
 
 In attempting to find existing solutions, many articles were found on popular websites detailing how and why users should detach their lives from social media. Some of these are linked below:
 
@@ -44,15 +45,24 @@ In attempting to find existing solutions, many articles were found on popular we
 * [Unfollowing all my Facebook friends | Damián Le Nouaille, Medium](https://medium.com/@damln/unfollowing-all-my-facebook-friends-part-1-730ae3bc2de3)
 * [Smartphones are driving us to distraction. Here’s help. | ComputerWorld](https://www.computerworld.com/article/3233286/smartphones/smartphones-are-driving-us-to-distraction-here-s-help.html)
 
-UNFOLLOW EVERYTHING
+Here, the third article detailing how readers should unfollow all of their Facebook friends along with groups, organizations and public figures appeared to be the most interesting. The end goal to the method provided was to completely clear the Facebook feed, and while this was thought to be drastic, its advantage would be that users would still be connected will all of their Facebook friends. Unfriending may be seen by others as hostile, and unfollowing achieves the same result, without the negative impact on how others see the user.
 
+The main problem with each of these educational articles however is that while readers may understand why they should reduce their footprint on social media after reading them, they don't enforce readers to take action, or change the habits that they already have.
+
+### RSPH Awareness Campaigns
 ![#StatusOfMind Report Cover](https://www.rsph.org.uk/uploads/assets/derivatives/featuredpanelimage_852bc4924d42a7dc79b182d4b566e15c/f031018f-3134-4da1-91b802d2889fa67d.jpg)
 
-The Royal Society for Public Health from the UK has a social media campaign for raising awareness about social media called #StatusOfMind, which is backed by a report many articles detailing their discovered adverse effects of social media. More recently, they have also been running a ScrollFreeSeptember campaign, which encourages youth to turn off social media over the month of September.
+The Royal Society for Public Health (RSPH) from the UK has a social media campaign for raising awareness about social media called #StatusOfMind, which is backed by a report and many articles detailing their discovered adverse effects of social media. More recently, they have also been running a ScrollFreeSeptember campaign, which encourages youth to turn off social media over the month of September.
+
+The impact of these campaigns is difficult to judge. As they have been centred around the UK, the level of awareness reached by these campaigns isn't apparent in Australia. One identified advantage of the RSPH initiatives however is that the ScrollFreeSeptember campaign encourages viewers to take action over a full month. Those that participate would then be able to see the advantages of stopping social media use, potentially adjust their habits afterwards. Another advantage is that the #StatusOfMind campaign emphasizes that some social networks have more positive impacts than others. YouTube is promoted as the healthiest social network to use while Instagram is promoted as being the worst.
+
+The disadvantage here is that again, drastic measures are taken. By asking participants to stop use of social media, ScrollFreeSeptember takes away from participants both the positive and negative effects afforded by social media. Similarly, in encouraging users to spend more time on Youtube than Instagram in the #StatusOfMind campaign, the RSPH have missed that those two platforms help users in different ways. "Social networking" on YouTube is one largely one-sided, and almost all users spend much more time consuming that contributing content.
+
+### DistractaGone
 
 ![DistractaGone smartphone locker](https://ph-files.imgix.net/99cacdbb-920c-4427-9db2-72158e21362d?auto=format&auto=compress&codec=mozjpeg&cs=strip)
 
-In products (either software or physical) addressing the problem space, very little was found. The only solution found was DistractaGone, a box which can lock smartphones for a set amount of time.
+In products (either software or physical) addressing the problem space, very little was found. The only solution found was DistractaGone, a box which can lock smartphones for a set amount of time. This solution not only stops users from accessing social media, but all other features which are available on their smartphones. It is believed that while the DistractaGone can eliminate smartphone distractions over short periods of time, it isn't a long term solution to overuse of social media. Where its users don't feel that their full attention is required somewhere else, they may fall back to old habits and continue their regular use of social media and experience that same changes in well-being that usually result.
 
 ## Design Opportunity / Concepts
 
