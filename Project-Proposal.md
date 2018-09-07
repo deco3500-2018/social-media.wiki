@@ -73,12 +73,19 @@ As no existing solutions to the problem space were found which used technology t
 
 Some initial concepts that we want to explore are outlined below:
 
-### Unfriend
+#### Unfriend
 
 This is a mobile application which intends to sit on users smartphones alongside Facebook, Instagram and Snapchat. The idea will be to monitor a user's interaction with others on each social network and determine the 'friends' a user has which they haven't interacted with in a while. This could be done through either monitoring of the smartphone, or by taking data from the APIs of each social media platform. If a friend hasn't been interacting with the user at all, the user will be alerted (e.g. notification). After some elapsed period, the user will be alerted again. If there continues to be no interaction between the two people, the application will unfriend or unfollow that person.
 
 By providing users with alerts, the application encourages interaction between friends who haven't communicated in a long time. As friends which don't communicate at all will automatically be removed from the user's social networks, users of the application will tend to follow fewer people, and only receive updates on their feed about people that they know well.
 
+#### Social Media Health Orb
+
+This is a tangible computing solution which is a colour changing orb which may sit somewhere in a user's home or be taken around with them. The orb should then show either positive (green, blue, yellow) or negative (red, orange, black) colours based on the monitored social media habits of the user. The orb aims to subtly remind users whether they are spending too much time browsing through others' profiles, and whether they may be spending too little time directly communicating with others. A web application may also accompany the orb, which can provide a more detailed breakdown of how the user can adjust their behaviour to maximise well-being.
+
+#### Social Networking Score
+
+An idea similar to the orb is a social media "score", which aggregates factors such as time spent scrolling feeds, types of content looked at, frequency of direct conversations and intimacy of conversations to summarise whether a user's behaviours may be contributing positively or negatively to their well-being. This gamifies the process of changing habits on social media towards more healthy ones, and rewards users for it. This score could be presented in a variety of forms, including a mobile app, web application, or a tangible 'scorebord' which the user might take with them. The score is not shown to others as comparison is not the goal.
 
 ## Plan of Work (include timeline)
 
