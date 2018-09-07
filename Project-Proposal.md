@@ -9,23 +9,24 @@ By the end of the semester, our team aims to have gained a strong understanding 
 The domain we will be looking into is *reducing the negative effects in emotion and well-being that are created from use of social media*.
 
 ### Problem Space
-From the initial research conducted, it has been shown that use of social networks such as Facebook, Instagram and Snapchat can lead to reductions in well-being related to lowered self confidence and life satisfaction, feelings of exclusion, anxiety, lowered self-awareness, depression and loneliness. [7][11][14][15][16] It is commonly understood that these effects arise from users comparing themselves with others, leading to social media platforms becoming a 'competition' for beauty and self-image.
+From the initial research conducted, it has been shown that use of social networks such as Facebook, Instagram and Snapchat can lead to reductions in well-being related to lowered self confidence and life satisfaction, feelings of exclusion, anxiety, lowered self-awareness, depression and loneliness. [7][11][14][16] It is commonly understood that these effects arise from users comparing themselves with others, leading to social media platforms becoming a 'competition' for beauty and self-image. [12][15]
 
-With an estimated number of 3.2 billion social network users worldwide, there is no doubt that this is a big problem effecting the people of our society.("Global Social Media Research Summary 2018", 2018) In other words, social media has a reach of 42% of the global population, and is growing in impact at a year-on-year rate of 13%. ("Current World Population", 2018) ("Global Social Media Research Summary 2018", 2018) Among young adults, research has found that 90% of college students have used Facebook, and that 97% of them check it daily with an average browsing time of 1 hour and 40 minutes (Mastrodicasa & Metellus, 2013).
+With an estimated number of 3.2 billion social network users worldwide, there is no doubt that this is a big problem effecting the people of our society.[1] Social media has a reach of 42% of the global population, and is growing in impact at a year-on-year rate of 13%. [6] Among young adults, research has found that 90% of college students have used Facebook, and that 97% of them check it daily with an average browsing time of 1 hour and 40 minutes.[4]
 
-While social network users tend to be more well connected, greater social connectedness also doesn't necessarily translate into meaningful and authentic friendships in reality. (Ryan, Allen, Gray, & Mclnerney, 2017) Social network use has also been shown to reduce numbers and lower quality of face-to-face interactions overall. (“The Negative Impacts of Social Media on Face-to-Face Interactions”, 2015)
+While social network users tend to be more well connected, greater social connectedness also doesn't necessarily translate into meaningful and authentic friendships in reality. [8] Social network use has also been shown to reduce numbers and lower quality of face-to-face interactions overall. [5]
 
 On the other hand, prior research conducted before the beginning of the project also showed that there are undeniably 'good' aspects to use of social media. These are features that contribute positively to well-being, and include:
 
-* Sharing feelings and stories
-* Learning and understanding the self through writing and self expression
-* Finding out about real life events, leading to 'traditional' social interaction
-* Building friendships
-* Learning about the surrounding world for young adolescents
+* Sharing feelings and stories [11]
+* Learning and understanding the self through writing and self expression [9]
+* Finding out about real life events, leading to 'traditional' social interaction [11]
+* Building friendships [7]
+* Learning about the surrounding world for young adolescents [7]
 
-Further research has also shown that between those who use Facebook and those who do not, Facebook users have higher values of social support, life satisfaction and subjective happiness while non-users have significantly higher values of depression symptoms. (Brailovskaia, 2016)
+Further research has also shown that between those who use Facebook and those who do not, Facebook users have higher values of social support, life satisfaction and subjective happiness while non-users have significantly higher values of depression symptoms. [13]
 
 Overall, social networks may be looked at as a double edged sword for teens and young adults. Among other things, they are a source of anxiety and concern for self-image, but also a method through which they can build friendships, express themselves and learn.
+
 ## Intended Audience
 
 Thanks to social media, anyone, from any age, can use social media platforms, with just the simple click of a button. However, for our project, we are aiming to narrow down our target audience to teenagers, and young adults between the ages of 15 - 25 years old. The reason we have chosen to focus on this age group is that teenager and people in their early 20's are just beginning to find out who they are and what type of person they want to be. Nowadays, with the social media being the main platform of how people share and show their lives, it has been apparent that sharing everything online doesn't always have a positive feedback. With our project, we aim to reduce the negative aspects associated with online sharing, to help let young adults and adolescents enjoy more of their youth.
