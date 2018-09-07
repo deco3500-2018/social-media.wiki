@@ -226,7 +226,14 @@ Capabilities needed
 [12]	A. Chowdhry, “Study Says Instagram Is Ranked The Worst Social App For Causing Young People To Feel Depressed,” Forbes. [Online]. Available: https://www.forbes.com/sites/amitchowdhry/2017/05/31/instagram-depression/. [Accessed: 07-Sep-2018].
 
 [13]	J. Brailovskaia and J. Margraf, “Comparing Facebook Users and Facebook Non-Users: Relationship between Personality Traits and Mental Health Variables – An Exploratory Study,” PLOS ONE, vol. 11, no. 12, p. e0166999, Dec. 2016.
+
 [14]	T. Argo and L. Lowery, “The Effects of Social Media on Adolescent Health and Well-Being,” J. Adolesc. Health, vol. 60, no. 2, Supplement 1, pp. S75–S76, Feb. 2017.
+
 [15]	L. Qiu, H. Lin, and A. K. Leung, “How Does Facebook Browsing Affect Self-awareness and Social Well-being: The Role of Narcissism,” in Proceedings of the 7th International Conference on Advances in Computer Entertainment Technology, New York, NY, USA, 2010, pp. 100–101.
+
 [16]	H. B. Shakya and N. A. Christakis, “Association of Facebook Use With Compromised Well-Being: A Longitudinal Study,” Am. J. Epidemiol., vol. 185, no. 3, pp. 203–211, Feb. 2017.
+
+[17]	“Checking the SCORE – Tom Graves / Tetradian.”. [Online]. Available: 
+http://weblog.tetradian.com/2013/06/29/checking-the-score/. [Accessed: 07-Sep-2018].
+
 
