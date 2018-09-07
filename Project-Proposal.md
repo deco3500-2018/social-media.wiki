@@ -65,6 +65,10 @@ The disadvantage here is that again, drastic measures are taken. By asking parti
 
 In products (either software or physical) addressing the problem space, very little was found. The only solution found was DistractaGone, a box which can lock smartphones for a set amount of time. This solution not only stops users from accessing social media but all other features which are available on their smartphones. It is believed that while the district has gone can eliminate smartphone distractions over short periods of time, it isn't a long-term solution to overuse of social media. Where its users don't feel that their full attention is required somewhere else, they may fall back to old habits and continue their regular use of social media and experience that same changes in well-being that usually result.
 
+### Our Designs
+
+The existing solutions found all take an all or nothing approach to social media. Users are encouraged to delete a large number of friends, unfollow everyone, stop social media usage entirely, or physically restrict themselves from using their phones. What should be recognised is that by doing this, users would close themselves off from the legitimate benefits which social networks can bring. It is likely for this reason that the methods found are not in widespread use. As stated in the section below, the prototypes developed in this project will aim to be softer in still allowing social media, but optimising it for maximum benefit.
+
 ## Design Opportunity / Concepts
 
 The design opportunity of this project is to enhance the quality of time on social media for young adults by encouraging activites which provide a boost in well-being while discouraging activities which are known to be negative. More specifically, we want to encourage aspects of social media such as direct communication with peers, building close friendships, expression of self and discovery of real life events while discouraging comparison of self with others and concerns about self image.
