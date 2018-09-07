@@ -176,16 +176,32 @@ We aspire to develop a functional prototype which serves as a potential solution
 - Integrated
 
 ## References (Domain/Problem Space) 
-Current World Population. (2018). Retrieved from http://www.worldometers.info/world-population/
+[1]	“Global social media research summary 2018,” Smart Insights, 28-Mar-2018. [Online]. Available: https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/. [Accessed: 07-Sep-2018].
 
-Dronen, S. O. (2014). How private social media use at work affects work performance. Retrieved from https://www.uib.no/en/news/82649/how-private-social-media-use-work-affects-work-performance
+[2]	“How private social media use at work affects work performance,” University of Bergen. [Online]. Available: https://www.uib.no/en/news/82649/how-private-social-media-use-work-affects-work-performance. [Accessed: 07-Sep-2018].
 
-Global Social Media Research Summary 2018. (2018). Retrieved from https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/
+[3]	“Social Media and its Impact on Mental Health - Sternberg Clinic.” [Online]. Available: http://www.sternbergclinic.com.au/social-media-and-its-impact-on-mental-health/. [Accessed: 07-Sep-2018].
 
-Mastrodicasa, J., & Metellus, P. (2013). The Impact of Social Media on College Students. Journal of College and Character,14(1), 21-30. Retrieved from https://www.tandfonline.com/doi/pdf/10.1515/jcc-2013-0004
+[4]	J. Mastrodicasa and P. Metellus, “The Impact of Social Media on College Students,” J. Coll. Character, vol. 14, no. 1, pp. 21–30, Feb. 2013.
 
-Ryan, T., Allen, K., Gray, D., & McInerney, D. (2017). How Social Are Social Media? A Review of Online Social Behaviour and Connectedness. Journal of Relationships Research, 8, E8. doi:10.1017/jrr.2017.13
+[5]	“The Negative Impacts of Social Media on Face-to-Face Interactions – Final Inquiry Project.” [Online]. Available: https://rampages.us/peasedn200/2015/12/01/final-inquiry-project/. [Accessed: 07-Sep-2018].
 
-Social Media and its Impact on Mental Health - Sternberg Clinic. (2018). Retrieved from http://www.sternbergclinic.com.au/social-media-and-its-impact-on-mental-health/
+[6]	“World Population Clock: 7.6 Billion People (2018) - Worldometers.” [Online]. Available: http://www.worldometers.info/world-population/. [Accessed: 07-Sep-2018].
 
-The Negative Impacts of Social Media on Face-to-Face Interactions. (2015). Retrieved from https://rampages.us/peasedn200/2015/12/01/final-inquiry-project/
+[7]	T. Kaya and H. Bicen, “The effects of social media on students’ behaviors; Facebook as a case study,” Comput. Hum. Behav., vol. 59, pp. 374–379, Jun. 2016.
+
+[8]	G. S. O’Keeffe, K. Clarke-Pearson, and C. on C. and Media, “The Impact of Social Media on Children, Adolescents, and Families,” Pediatrics, vol. 127, no. 4, pp. 800–804, Apr. 2011.
+
+[9]	P. M. Valkenburg, “Understanding Self-Effects in Social Media,” Hum. Commun. Res., vol. 43, no. 4, pp. 477–490, Oct. 2017.
+
+[10]	M. Choi and C. L. Toma, “Social sharing through interpersonal media: Patterns and effects on emotional well-being,” Comput. Hum. Behav., vol. 36, pp. 530–541, Jul. 2014.
+
+[11]	A. Suphan and B. Mierzejewska, “Happy Online and in Real Life Too?: How Social Media Interactions Affect Real Life Well-being of Students in the U.S. And Germany,” in Proceedings of the 2015 International Conference on Social Media & Society, New York, NY, USA, 2015, pp. 8:1–8:8.
+
+[12]	A. Chowdhry, “Study Says Instagram Is Ranked The Worst Social App For Causing Young People To Feel Depressed,” Forbes. [Online]. Available: https://www.forbes.com/sites/amitchowdhry/2017/05/31/instagram-depression/. [Accessed: 07-Sep-2018].
+
+[13]	J. Brailovskaia and J. Margraf, “Comparing Facebook Users and Facebook Non-Users: Relationship between Personality Traits and Mental Health Variables – An Exploratory Study,” PLOS ONE, vol. 11, no. 12, p. e0166999, Dec. 2016.
+[14]	T. Argo and L. Lowery, “The Effects of Social Media on Adolescent Health and Well-Being,” J. Adolesc. Health, vol. 60, no. 2, Supplement 1, pp. S75–S76, Feb. 2017.
+[15]	L. Qiu, H. Lin, and A. K. Leung, “How Does Facebook Browsing Affect Self-awareness and Social Well-being: The Role of Narcissism,” in Proceedings of the 7th International Conference on Advances in Computer Entertainment Technology, New York, NY, USA, 2010, pp. 100–101.
+[16]	H. B. Shakya and N. A. Christakis, “Association of Facebook Use With Compromised Well-Being: A Longitudinal Study,” Am. J. Epidemiol., vol. 185, no. 3, pp. 203–211, Feb. 2017.
+
