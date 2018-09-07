@@ -163,7 +163,7 @@ We aspire to develop a functional prototype which serves as a potential solution
 
 ![SCORE diagram](https://github.com/deco3500-2018/social-media/blob/master/SCORE.png)
 
-SCORE is used for quick assessment of strategy and tactics. The aim of SCORE it to assess both before and after action such as the support of continuous improvement. 
+SCORE is used for quick assessment of strategy and tactics. The aim of SCORE it to assess both before and after action such as the support of continuous improvement. [17]
 
 **S**trengths 
 - Helping people to keep in touch with long-lost friends 
