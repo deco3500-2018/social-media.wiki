@@ -144,6 +144,8 @@ Technical Requirements:
 - Maintenance needs and support for the concept
 - Main milestones of development
 
+The main purpose of deciding these requirements will be to cement the ideas that will be pursued over the rest of the course. For the technical requirements, consideration should be made for the time available also be justifiable by the domain research or data collected.
+
 #### Phase 2: First Prototype (Week 10)
 
 With Iteration of the Low Fidelity Prototype, we can then start with the first prototype (Medium Fidelity Prototype) by using an appropriate platform/architecture (InvisionApp) for the App.
