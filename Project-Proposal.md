@@ -1,31 +1,31 @@
 ## Introduction
-Social media and its associated mental health effects is a major topic of concern and discussion at the moment. Especially among the age group of younger adults, people are worried that they spend too much time using social media. Both studies and individual reports have shown that extended use may lead to feelings of loneliness and depression, the exact feelings that connecting with others should reduce. The project proposed in this document aims to explore this problem space, and will detail the problem which exists and the design opportunity which may be taken advantage of. An outline will be made of initial concepts could be explored, and how these could be looked at over the second half of DECO3500.
+Social media and its associated mental health effects is a major topic of concern and discussion at the moment. Especially among the age group of younger adults, people are worried that they spend too much time using social media. Both studies and individual reports have shown that extended use may lead to feelings of loneliness and depression, the exact feelings that connecting with others should reduce. The project proposed in this document aims to explore this problem space and will detail the problem which exists and the design opportunity which may be taken advantage of. An outline will be made of initial concepts could be explored, and how these could be looked at over the second half of DECO3500.
 
-By the end of the semester, our team aims to have gained a strong understanding around the problem of social media overuse and associated mental health effects. We also hope to have developed a working and presentable prototype which demonstrates a solution for helping yound adults deal with being overwhelmed by social media. This could come in the form of a web/mobile application, or follow some other interaction paradigm such as tangible or persuasive computing.
+By the end of the semester, our team aims to have gained a strong understanding of the problem of social media overuse and associated mental health effects. We also hope to have developed a working and presentable prototype which demonstrates a solution for helping young adults deal with being overwhelmed by social media. This could come in the form of a web/mobile application, or follow some other interaction paradigm such as tangible or persuasive computing.
 
 ## Domain/Problem Space
 
 ### Domain
-The domain we will be looking into is *reducing the negative effects in emotion and well-being that are created from use of social media*.
+The domain we will be looking into is *reducing the negative effects on emotion and well-being that are created from the use of social media*.
 
 ### Problem Space
-From the initial research conducted, it has been shown that use of social networks such as Facebook, Instagram and Snapchat can lead to reductions in well-being related to lowered self confidence and life satisfaction, feelings of exclusion, anxiety, lowered self-awareness, depression and loneliness. [7][11][14][16] It is commonly understood that these effects arise from users comparing themselves with others, leading to social media platforms becoming a 'competition' for beauty and self-image. [12][15]
+From the initial research conducted, it has been shown that use of social networks such as Facebook, Instagram and Snapchat can lead to reductions in well-being related to lowered self-confidence and life satisfaction, feelings of exclusion, anxiety, lowered self-awareness, depression and loneliness. [7][11][14][16] It is commonly understood that these effects arise from users comparing themselves with others, leading to social media platforms becoming a 'competition' for beauty and self-image. [12][15]
 
-With an estimated number of 3.2 billion social network users worldwide, there is no doubt that this is a big problem effecting the people of our society.[1] Social media has a reach of 42% of the global population, and is growing in impact at a year-on-year rate of 13%. [6] Among young adults, research has found that 90% of college students have used Facebook, and that 97% of them check it daily with an average browsing time of 1 hour and 40 minutes.[4]
+With an estimated number of 3.2 billion social network users worldwide, there is no doubt that this is a big problem affecting the people of our society.[1] Social media has a reach of 42% of the global population and is growing in impact at a year-on-year rate of 13%. [6] Among young adults, research has found that 90% of college students have used Facebook and that 97% of them check it daily with an average browsing time of 1 hour and 40 minutes.[4]
 
 While social network users tend to be more well connected, greater social connectedness also doesn't necessarily translate into meaningful and authentic friendships in reality. [8] Social network use has also been shown to reduce numbers and lower quality of face-to-face interactions overall. [5]
 
-On the other hand, prior research conducted before the beginning of the project also showed that there are undeniably 'good' aspects to use of social media. These are features that contribute positively to well-being, and include:
+On the other hand, prior research conducted before the beginning of the project also showed that there are undeniably 'good' aspects to the use of social media. These are features that contribute positively to well-being, and include:
 
 * Sharing feelings and stories [11]
-* Learning and understanding the self through writing and self expression [9]
-* Finding out about real life events, leading to 'traditional' social interaction [11]
+* Learning and understanding the self through writing and self-expression [9]
+* Finding out about real-life events, leading to 'traditional' social interaction [11]
 * Building friendships [7]
 * Learning about the surrounding world for young adolescents [7]
 
 Further research has also shown that between those who use Facebook and those who do not, Facebook users have higher values of social support, life satisfaction and subjective happiness while non-users have significantly higher values of depression symptoms. [13]
 
-Overall, social networks may be looked at as a double edged sword for teens and young adults. Among other things, they are a source of anxiety and concern for self-image, but also a method through which they can build friendships, express themselves and learn.
+Overall, social networks may be looked at as a double-edged sword for teens and young adults. Among other things, they are a source of anxiety and concern for self-image, but also a method through which they can build friendships, express themselves and learn.
 
 ## Intended Audience
 
@@ -48,26 +48,26 @@ In attempting to find existing solutions, many articles were found on popular we
 
 Here, the third article detailing how readers should unfollow all of their Facebook friends along with groups, organizations and public figures appeared to be the most interesting. The end goal to the method provided was to completely clear the Facebook feed, and while this was thought to be drastic, its advantage would be that users would still be connected will all of their Facebook friends. Unfriending may be seen by others as hostile, and unfollowing achieves the same result, without the negative impact on how others see the user.
 
-The main problem with each of these educational articles however is that while readers may understand why they should reduce their footprint on social media after reading them, they don't enforce readers to take action, or change the habits that they already have.
+The main problem with each of these educational articles, however, is that while readers may understand why they should reduce their footprint on social media after reading them, they don't enforce readers to take action or change the habits that they already have.
 
 ### RSPH Awareness Campaigns
 ![#StatusOfMind Report Cover](https://www.rsph.org.uk/uploads/assets/derivatives/featuredpanelimage_852bc4924d42a7dc79b182d4b566e15c/f031018f-3134-4da1-91b802d2889fa67d.jpg)
 
 The Royal Society for Public Health (RSPH) from the UK has a social media campaign for raising awareness about social media called #StatusOfMind, which is backed by a report and many articles detailing their discovered adverse effects of social media. More recently, they have also been running a ScrollFreeSeptember campaign, which encourages youth to turn off social media over the month of September.
 
-The impact of these campaigns is difficult to judge. As they have been centred around the UK, the level of awareness reached by these campaigns isn't apparent in Australia. One identified advantage of the RSPH initiatives however is that the ScrollFreeSeptember campaign encourages viewers to take action over a full month. Those that participate would then be able to see the advantages of stopping social media use, potentially adjust their habits afterwards. Another advantage is that the #StatusOfMind campaign emphasizes that some social networks have more positive impacts than others. YouTube is promoted as the healthiest social network to use while Instagram is promoted as being the worst.
+The impact of these campaigns is difficult to judge. As they have been centred around the UK, the level of awareness reached by these campaigns isn't apparent in Australia. One identified advantage of the RSPH initiatives, however, is that the ScrollFreeSeptember campaign encourages viewers to take action over a full month. Those that participate would then be able to see the advantages of stopping social media use, potentially adjust their habits afterwards. Another advantage is that the #StatusOfMind campaign emphasizes that some social networks have more positive impacts than others. YouTube is promoted as the healthiest social network to use while Instagram is promoted as being the worst.
 
-The disadvantage here is that again, drastic measures are taken. By asking participants to stop use of social media, ScrollFreeSeptember takes away from participants both the positive and negative effects afforded by social media. Similarly, in encouraging users to spend more time on Youtube than Instagram in the #StatusOfMind campaign, the RSPH have missed that those two platforms help users in different ways. "Social networking" on YouTube is one largely one-sided, and almost all users spend much more time consuming that contributing content.
+The disadvantage here is that again, drastic measures are taken. By asking participants to stop the use of social media, ScrollFreeSeptember takes away from participants both the positive and negative effects afforded by social media. Similarly, in encouraging users to spend more time on Youtube than Instagram in the #StatusOfMind campaign, the RSPH have missed that those two platforms help users in different ways. "Social networking" on YouTube is one largely one-sided, and almost all users spend much more time consuming that contributing content.
 
 ### DistractaGone
 
 ![DistractaGone smartphone locker](https://ph-files.imgix.net/99cacdbb-920c-4427-9db2-72158e21362d?auto=format&auto=compress&codec=mozjpeg&cs=strip)
 
-In products (either software or physical) addressing the problem space, very little was found. The only solution found was DistractaGone, a box which can lock smartphones for a set amount of time. This solution not only stops users from accessing social media, but all other features which are available on their smartphones. It is believed that while the DistractaGone can eliminate smartphone distractions over short periods of time, it isn't a long term solution to overuse of social media. Where its users don't feel that their full attention is required somewhere else, they may fall back to old habits and continue their regular use of social media and experience that same changes in well-being that usually result.
+In products (either software or physical) addressing the problem space, very little was found. The only solution found was DistractaGone, a box which can lock smartphones for a set amount of time. This solution not only stops users from accessing social media but all other features which are available on their smartphones. It is believed that while the district has gone can eliminate smartphone distractions over short periods of time, it isn't a long-term solution to overuse of social media. Where its users don't feel that their full attention is required somewhere else, they may fall back to old habits and continue their regular use of social media and experience that same changes in well-being that usually result.
 
 ## Design Opportunity / Concepts
 
-The design opportunity of this project is to enhance the quality of time on social media for young adults by encouraging activites which provide a boost in well-being while discouraging activities which are known to be negative. More specifically, we want to encourage aspects of social media such as direct communication with peers, building close friendships, expression of self and discovery of real life events while discouraging comparison of self with others and concerns about self image.
+The design opportunity of this project is to enhance the quality of time on social media for young adults by encouraging activities which provide a boost in well-being while discouraging activities which are known to be negative. More specifically, we want to encourage aspects of social media such as direct communication with peers, building close friendships, expression of self and discovery of real-life events while discouraging comparison of self with others and concerns about self-image.
 
 As no existing solutions to the problem space were found which used technology to warn and persuade users, this will be an interesting design opportunity to explore. The final presented solution may come in the form of a mobile application, web application or tangible computing device and may use persuasive computing ideas to change behaviour.
 
@@ -81,11 +81,11 @@ By providing users with alerts, the application encourages interaction between f
 
 #### Social Media Health Orb
 
-This is a tangible computing solution which is a colour changing orb which may sit somewhere in a user's home or be taken around with them. The orb should then show either positive (green, blue, yellow) or negative (red, orange, black) colours based on the monitored social media habits of the user. The orb aims to subtly remind users whether they are spending too much time browsing through others' profiles, and whether they may be spending too little time directly communicating with others. A web application may also accompany the orb, which can provide a more detailed breakdown of how the user can adjust their behaviour to maximise well-being.
+This is a tangible computing solution which is a colour changing orb which may sit somewhere in a user's home or be taken around with them. The orb should then show either positive (green, blue, yellow) or negative (red, orange, black) colours based on the monitored social media habits of the user. The orb aims to subtly remind users whether they are spending too much time browsing through others' profiles and whether they may be spending too little time directly communicating with others. A web application may also accompany the orb, which can provide a more detailed breakdown of how the user can adjust their behaviour to maximise well-being.
 
 #### Social Networking Score
 
-An idea similar to the orb is a social media "score", which aggregates factors such as time spent scrolling feeds, types of content looked at, frequency of direct conversations and intimacy of conversations to summarise whether a user's behaviours may be contributing positively or negatively to their well-being. This gamifies the process of changing habits on social media towards more healthy ones, and rewards users for it. This score could be presented in a variety of forms, including a mobile app, web application, or a tangible 'scorebord' which the user might take with them. The score is not shown to others as comparison is not the goal.
+An idea similar to the orb is a social media "score", which aggregates factors such as time spent scrolling feeds, types of the content looked at, the frequency of direct conversations and intimacy of conversations to summarise whether a user's behaviours may be contributing positively or negatively to their well-being. This qualifies the process of changing habits on social media towards more healthy ones and rewards users for it. This score could be presented in a variety of forms, including a mobile app, web application, or a tangible 'scoreboard' which the user might take with them. The score is not shown to others as a comparison is not the goal.
 
 ## Plan of Work 
 
@@ -95,13 +95,13 @@ General Plan of Work:
    -  This process has been started with domain research in this proposal document. As a team, everyone should have a clear idea of what is happening and what to do next. 
 
 2. Conduct Research
-   - This process of research can be broken down into 2 parts including primary research and secondary research. Part of the research has been done in this proposal document such as Domain research and existing solutions which covers part of secondary research. Primary research includes qualitative research and quantitative research. 
+   - This process of research can be broken down into 2 parts including primary research and secondary research. Part of the research has been done in this proposal document such as Domain research and existing solutions which covers part of the secondary research. Primary research includes qualitative research and quantitative research. 
 
 3. Data analysing
    - With the data collected from both primary research and secondary research, we can then move onto analysing them and get insights to come up with a solution for the domain problem. 
 
 4. Team Planning
-   - In this phase of the plan, we have to sit down as a team to have a meeting to brainstorm ideas and breakdown the next part of plan of work into Gant chart. If it is a physical set-up or things that are not related to developing an App, be prepared to come up with plans on making the prototype and having more research and testing into it. Evaluation and iteration of the prototype is vital for any sort of project to have improvements on the next phase. If it is developing a mobile application, most of us have experience in this and five phases are laid down below so that we can proceed with the plan. 
+   - In this phase of the plan, we have to sit down as a team to have a meeting to brainstorm ideas and break down the next part of the plan of work into Gant chart. If it is a physical set-up or things that are not related to developing an App, be prepared to come up with plans on making the prototype and having more research and testing into it. Evaluation and iteration of the prototype are vital for any sort of project to have improvements on the next phase. If it is developing a mobile application, most of us have experience in this and five phases are laid down below so that we can proceed with the plan. 
 
 If we are heading onto making an App, the below five phases can be useful for us to implement. 
 
@@ -165,10 +165,10 @@ Bachelor of Engineering (Software) / Science (Mathematics)
 Bachelor of Information Technology (Information Technology & User Experience)
 
 ### Our Strengths
-As our group comprises of mainly front-end developers, our strengths lie primarily in user interface and user experience design, coupled with strong research skills.
+As our group comprises of mainly front-end developers, our strengths lie primarily in the user interface and user experience design, coupled with strong research skills.
 
 ### Our Weaknesses
-Our homogeneity in skill sets could be potential weakness, especially if we encounter challenges in other areas such as back-end development.
+Our homogeneity in skill sets could be a potential weakness, especially if we encounter challenges in other areas such as back-end development.
 
 Apart from that, we could face difficulties amalgamating our ideas and reaching a consensus on the final product.
 
@@ -179,16 +179,16 @@ We aspire to develop a functional prototype which serves as a potential solution
 
 ![SCORE diagram](https://github.com/deco3500-2018/social-media/blob/master/SCORE.png)
 
-SCORE is used for quick assessment of strategy and tactics. The aim of SCORE it to assess both before and after action such as the support of continuous improvement. [17]
+SCORE is used for quick assessment of strategy and tactics. The aim of SCORE it to assess both before and after activities such as the support for continuous improvement. [17]
 
 **S**trengths 
 - Helping people to keep in touch with long-lost friends 
-- Proposal document is ready for the next step of project
-- Team members has great skills on User Experience, Design and willing to take the challenge to work on new things.
+- Proposal document is ready for the next step of the project
+- Team members have great skills on User Experience, Design and willing to take the challenge to work on new things.
 - If it is going to be a mobile app, tools are ready (InvisionApp) and most of the members have experienced it. 
 
 Support
-- Lecturer and tutors are our main resources for help and support in order for us to stay in the right path of the project.  
+- Lecturer and tutors are our main resources for help and support in order for us to stay on the right path of the project.  
 
 **C**hallenges
 - To be as original as it is (Many could have come across this problem and has solutions for it. 
@@ -198,21 +198,21 @@ Support
 Constraints
 - The time to complete the full project is not sufficient as we are students and other courses are awaiting us to complete, nevertheless, we will split up the work as a team to finish what we could and get the best out of it. 
 Capabilities needed
-- Although some of us has been learning and doing basic programming, but if it is a different language, it might take time for us to develop the new skill.
+- Although some of us has been learning and doing basic programming, if it is a different language, it might take time for us to develop the new skill.
 
 **O**ptions
-- Opportunity to improve communication world wide
-- Trade-off between modelling everything and getting things done
+- Opportunity to improve communication worldwide
+- The trade-off between modelling everything and getting things done
 
 **R**esponses
 - A probable new solution 
-- New knowledege from the whole project whether it is a success or failure, going through the process of it can be meaningful. 
+- New knowledge from the whole project whether it is a success or failure, going through the process of it can be meaningful. 
 
 **E**ffectiveness
 - Efficient: In order make it efficient, we will have to fully utilise the resources we have either it is online or offline and not waste a single bit of it. 
 - Reliable: Consistently working on the project as a team will lead us to success by correcting each other’s mistakes and predict what will go wrong and prevent it from happening. 
 - Elegant: Key factors to this is to keep it simple with consistency to it. 
-- Appropriate: The functionality of the application or set-up has to suit the purpose of domain and the course itself. 
+- Appropriate: The functionality of the application or set-up has to suit the purpose of the domain and the course itself. 
 - Integrated: Having a basic support at the start but maximise the synergy across all systems when it gets bigger.
 
 
