@@ -67,13 +67,17 @@ In products (either software or physical) addressing the problem space, very lit
 
 ## Design Opportunity / Concepts
 
-The design opportunity in mind is to enhance the quality of the friendship by promoting greater interaction offline – one such possibility is through a mobile application.
+The design opportunity of this project is to enhance the quality of time on social media for young adults by encouraging activites which provide a boost in well-being while discouraging activities which are known to be negative. More specifically, we want to encourage aspects of social media such as direct communication with peers, building close friendships, expression of self and discovery of real life events while discouraging comparison of self with others and concerns about self image.
 
-While social media applications supplement conventional modes of connection, they are not the most effective way to nurture friendships, which require more effort than a “like” or “comment” on a post. People would need to dedicate time and energy to cultivate real and meaningful friendships.
+As no existing solutions to the problem space were found which used technology to warn and persuade users, this will be an interesting design opportunity to explore. The final presented solution may come in the form of a mobile application, web application or tangible computing device and may use persuasive computing ideas to change behaviour.
 
-In this application, if friends do not stay in touch, you will receive a notification that you have not spoken to this person in a certain amount of time. After an elapsed period (e.g. one week), you will get another notification that you need to communicate with your friend, otherwise he/she would be removed from your application (i.e. “unfriended”).
+Some initial concepts that we want to explore are outlined below:
 
-Hence, if people do not stay in touch, they will no longer be friends on the application. The application will be a supplement to a social media site like Facebook or Instagram, with the aim of developing more genuine friendships.
+### Unfriend
+
+This is a mobile application which intends to sit on users smartphones alongside Facebook, Instagram and Snapchat. The idea will be to monitor a user's interaction with others on each social network and determine the 'friends' a user has which they haven't interacted with in a while. This could be done through either monitoring of the smartphone, or by taking data from the APIs of each social media platform. If a friend hasn't been interacting with the user at all, the user will be alerted (e.g. notification). After some elapsed period, the user will be alerted again. If there continues to be no interaction between the two people, the application will unfriend or unfollow that person.
+
+By providing users with alerts, the application encourages interaction between friends who haven't communicated in a long time. As friends which don't communicate at all will automatically be removed from the user's social networks, users of the application will tend to follow fewer people, and only receive updates on their feed about people that they know well.
 
 
 ## Plan of Work (include timeline)
