@@ -123,20 +123,26 @@ If we are heading onto making an App, the below five phases can be useful for us
 
 #### Phase 1: Initial Requirements & Design (Week 8)
 
+The first phase of design may be started by completing some 'fieldwork' to determine general attitudes that people might have towards a technology that will change their social media habits. This will likely involve interviews with a variety of people between the ages of 15-25 to gain an understanding of how they perceive their own use of social media. Surveys may also be given to these people, asking them to evaluate their own social media usage over the previous week/month.
+
+To gain a broad statistical view of how teens and young adults view the impact of social media on themselves, an online survey may also be run. Questions in this survey will need to be worded carefully to avoid biasing of results.
+
+It is after the collection of data that we will revisit the concepts in the previous section, and decide on 3 concepts that we shall bring into the next phase of design. From the information collected, it may be necessary to change some of the concepts, or to form new ones entirely.
+
+Some clear requirements should be defined for each concept based on the information about teens and young adults collected. These requirements include
+
 General Requirements: 
-- Purpose of the App
-- Problems that the App will solve
-- Functionality of App
-- App features
-- Goals of Prototype
+- Purpose of the concept
+- Problems that the concept aims to solve
+- Functionality of concept
+- Concept features
+- Goals of prototype
 
 Technical Requirements:
-- The platform of the App (iOS, Android, both)
-- Database/ Server needed
-- Maintenance needs and support for the App
-- API documentation
-
-For this phase, a clear idea of initial concept will be laid down to mention the intention of the application and what it will do to help solve the real world problem. With the domain research and problem space being identified, we can start with a low fidelity prototype which can be a proper paper prototype or sketches to have a general idea of how the design will look like. 
+- The platform of the choice
+- Database/Server/backend technologies needed
+- Maintenance needs and support for the concept
+- Main milestones of development
 
 #### Phase 2: First Prototype (Week 10)
 
