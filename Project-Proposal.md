@@ -105,21 +105,25 @@ A further idea which stemmed from 'Stay in touch' is a simple reminder service w
 
 ## Plan of Work 
 
-General Plan of Work: 
+#### General Plan of Work
 
-1. Understanding the scope and domain of the project
-   -  This process has been started with domain research in this proposal document. As a team, everyone should have a clear idea of what is happening and what to do next. 
+Each phase of design will in general adhere to the following guidelines.
 
-2. Conduct Research
+1. Understanding the scope and domain of the phase
+   -  This process has been started with domain research in this proposal document. As a team, everyone should have a clear idea of what is happening and what to do next.
+
+2. Developing prototypes
+   - Work should be split up, and team members should ask each other for feedback as designs progress
+
+3. Collecting data
    - This process of research can be broken down into 2 parts including primary research and secondary research. Part of the research has been done in this proposal document such as Domain research and existing solutions which covers part of the secondary research. Primary research includes qualitative research and quantitative research. 
 
-3. Data analysing
-   - With the data collected from both primary research and secondary research, we can then move onto analysing them and get insights to come up with a solution for the domain problem. 
+4. Data analysing and prototype evaluation
+   - With the data collected from both primary research and secondary research, we can then move onto analysing them and get insights on how the prototypes have fared.
 
-4. Team Planning
-   - In this phase of the plan, we have to sit down as a team to have a meeting to brainstorm ideas and break down the next part of the plan of work into Gant chart. If it is a physical set-up or things that are not related to developing an App, be prepared to come up with plans on making the prototype and having more research and testing into it. Evaluation and iteration of the prototype are vital for any sort of project to have improvements on the next phase. If it is developing a mobile application, most of us have experience in this and five phases are laid down below so that we can proceed with the plan. 
+5. Team Planning
+   - In this phase of the plan, we have to sit down as a team to have a meeting to brainstorm ideas and break down the next part of the plan of work into a Gantt chart. Reflection should be done on how the team is performing, and whether changes in how we work may made to help.
 
-If we are heading onto making an App, the below five phases can be useful for us to implement. 
 
 #### Phase 1: Initial Requirements & Design (Week 8)
 
