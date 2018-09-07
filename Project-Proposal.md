@@ -163,16 +163,26 @@ We aspire to develop a functional prototype which serves as a potential solution
 
 ![SCORE diagram](https://github.com/deco3500-2018/social-media/blob/master/SCORE.png)
 
+SCORE is used for quick assessment of strategy and tactics. The aim of SCORE it to assess both before and after action such as the support of continuous improvement. 
+
 **S**trengths 
 - Helping people to keep in touch with long-lost friends 
 - Proposal document is ready for the next step of project
 - Team members has great skills on User Experience, Design and willing to take the challenge to work on new things.
 - If it is going to be a mobile app, tools are ready (InvisionApp) and most of the members have experienced it. 
 
+Support
+- Lecturer and tutors are our main resources for help and support in order for us to stay in the right path of the project.  
+
 **C**hallenges
 - To be as original as it is (Many could have come across this problem and has solutions for it. 
 - How we use existing solutions and come up with a better one is a greater challenge. 
-- Most of us are designers so it takes time to develop something. 
+- Most of us are designers, so it is a challenge for us to do development and to program an app. 
+
+Constraints
+- The time to complete the full project is not sufficient as we are students and other courses are awaiting us to complete, nevertheless, we will split up the work as a team to finish what we could and get the best out of it. 
+Capabilities needed
+- Although some of us has been learning and doing basic programming, but if it is a different language, it might take time for us to develop the new skill.
 
 **O**ptions
 - Opportunity to improve communication world wide
@@ -183,11 +193,12 @@ We aspire to develop a functional prototype which serves as a potential solution
 - New knowledege from the whole project whether it is a success or failure, going through the process of it can be meaningful. 
 
 **E**ffectiveness
-- Efficient
-- Reliable
-- Elegant
-- Appropriate
-- Integrated
+- Efficient: In order make it efficient, we will have to fully utilise the resources we have either it is online or offline and not waste a single bit of it. 
+- Reliable: Consistently working on the project as a team will lead us to success by correcting each other’s mistakes and predict what will go wrong and prevent it from happening. 
+- Elegant: Key factors to this is to keep it simple with consistency to it. 
+- Appropriate: The functionality of the application or set-up has to suit the purpose of domain and the course itself. 
+- Integrated: Having a basic support at the start but maximise the synergy across all systems when it gets bigger.
+
 
 ## References (Domain/Problem Space) 
 [1]	“Global social media research summary 2018,” Smart Insights, 28-Mar-2018. [Online]. Available: https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/. [Accessed: 07-Sep-2018].
