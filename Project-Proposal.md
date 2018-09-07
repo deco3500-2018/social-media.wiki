@@ -71,7 +71,7 @@ The existing solutions found all take an all or nothing approach to social media
 
 ## Design Opportunity / Concepts
 
-The design opportunity of this project is to enhance the quality of time on social media for young adults by encouraging activites which provide a boost in well-being while discouraging activities which are known to be negative. More specifically, we want to encourage aspects of social media such as direct communication with peers, building close friendships, expression of self and discovery of real life events while discouraging comparison of self with others and concerns about self image.
+The design opportunity of this project is to enhance the quality of time on social media for young adults by encouraging activities which provide a boost in well-being while discouraging activities which are known to be negative. More specifically, we want to encourage aspects of social media such as direct communication with peers, building close friendships, expression of self and discovery of real-life events while discouraging comparison of self with others and concerns about self-image.
 
 As no existing solutions to the problem space were found which used technology to warn and persuade users, this will be an interesting design opportunity to explore. The final presented solution may come in the form of a mobile application, web application or tangible computing device and may use persuasive computing ideas to change behaviour.
 
@@ -85,11 +85,11 @@ By providing users with alerts, the application encourages interaction between f
 
 #### Social media health orb
 
-This is a tangible computing solution which is a colour changing orb that may sit somewhere in a user's home or be taken around with them. The orb should show either positive (green, blue, yellow) or negative (red, orange, black) colours based on the monitored social media habits of the user. The orb aims to subtly remind users whether they are spending too much time browsing through others' profiles, and whether they may be spending too little time directly communicating with others. A web application may also accompany the orb, which can provide a more detailed breakdown of how the user can adjust their behaviour to maximise well-being.
+This is a tangible computing solution which is a colour changing orb that may sit somewhere in a user's home or be taken around with them. The orb should show either positive (green, blue, yellow) or negative (red, orange, black) colours based on the monitored social media habits of the user. The orb aims to subtly remind users whether they are spending too much time browsing through others' profiles and whether they may be spending too little time directly communicating with others. A web application may also accompany the orb, which can provide a more detailed breakdown of how the user can adjust their behaviour to maximise well-being.
 
 #### Social networking score
 
-An idea similar to the orb is a social media "score", which aggregates factors such as time spent scrolling feeds, types of content looked at, frequency of direct conversations and intimacy of conversations to summarise whether a user's behaviours may be contributing positively or negatively to their well-being. This gamifies the process of changing habits on social media towards more healthy ones, and rewards users for it. This score could be presented in a variety of forms, including a mobile app, web application, or a tangible 'scoreboard' which the user might take with them. The score is not shown to others as comparison is not the goal.
+An idea similar to the orb is a social media "score", which aggregates factors such as time spent scrolling feeds, types of the content looked at, the frequency of direct conversations and intimacy of conversations to summarise whether a user's behaviours may be contributing positively or negatively to their well-being. This qualifies the process of changing habits on social media towards more healthy ones and rewards users for it. This score could be presented in a variety of forms, including a mobile app, web application, or a tangible 'scoreboard' which the user might take with them. The score is not shown to others as the comparison is not the goal.
 
 #### Warning before people follow
 
@@ -97,7 +97,7 @@ One way to help prevent social networking users from polluting their feeds with 
 
 #### Stay in touch
 
-Another way to encourage strong direct contact between people on social media networks is to provide a service which lets users promise each other to 'stay in touch'. While this is a commonly used phrase which is most of the time well intentioned, people often forget to stay in contact after months or years, and lose a close contact. In order to use the service, both sides would need to agree to keep the promise. After a random time of no communication (months or years), the service would alert both users of the promise they had made earlier. Both users should be made aware that the opposite side has been alerted. Over time, the objective of this service is to have social network users staying in touch with more and more friends. This direct communication could then become a healthier and more engaging alternative to browsing social media. This service could be a web application, a tangible device or integrated into messaging services already in use.
+Another way to encourage strong direct contact between people on social media networks is to provide a service which lets users promise each other to 'stay in touch'. While this is a commonly used phrase which is most of the time well-intentioned, people often forget to stay in contact after months or years and lose close contact. In order to use the service, both sides would need to agree to keep the promise. After a random time of no communication (months or years), the service would alert both users of the promise they had made earlier. Both users should be made aware that the opposite side has been alerted. Over time, the objective of this service is to have social network users staying in touch with more and more friends. This direct communication could then become a healthier and more engaging alternative to browsing social media. This service could be a web application, a tangible device or integrated into messaging services already in use.
 
 #### Response reminder
 
@@ -122,16 +122,16 @@ Each phase of design will in general adhere to the following guidelines.
    - With the data collected from both primary research and secondary research, we can then move onto analysing them and get insights on how the prototypes have fared.
 
 5. Team Planning
-   - In this phase of the plan, we have to sit down as a team to have a meeting to brainstorm ideas and break down the next part of the plan of work into a Gantt chart. Reflection should be done on how the team is performing, and whether changes in how we work may made to help.
+   - In this phase of the plan, we have to sit down as a team to have a meeting to brainstorm ideas and break down the next part of the plan of work into a Gantt chart. Reflection should be done on how the team is performing, and whether changes in how we work may be made to help.
 
 
 #### Phase 1: Initial Requirements & Design (Week 8)
 
-The first phase of design may be started by completing some 'fieldwork' to determine general attitudes that people might have towards a technology that will change their social media habits. This will likely involve interviews with a variety of people between the ages of 15-25 to gain an understanding of how they perceive their own use of social media. Surveys may also be given to these people, asking them to evaluate their own social media usage over the previous week/month.
+The first phase of design may be started by completing some 'fieldwork' to determine the general attitudes that people might have towards a technology that will change their social media habits. This will likely involve interviews with a variety of people between the ages of 15-25 to gain an understanding of how they perceive their own use of social media. Surveys may also be given to these people, asking them to evaluate their own social media usage over the previous week/month.
 
 To gain a broad statistical view of how teens and young adults view the impact of social media on themselves, an online survey may also be run. Questions in this survey will need to be worded carefully to avoid biasing of results.
 
-It is after the collection of data that we will revisit the concepts in the previous section, and decide on 3 concepts that we shall bring into the next phase of design. From the information collected, it may be necessary to change some of the concepts, or to form new ones entirely.
+It is after the collection of data that we will revisit the concepts in the previous section, and decide on 3 concepts that we shall bring to the next phase of design. From the information collected, it may be necessary to change some of the concepts or to form new ones entirely.
 
 Some clear requirements should be defined for each concept based on the information about teens and young adults collected. These requirements include
 
@@ -170,13 +170,13 @@ In terms of usability, the following should also be done.
 
 3. Data analysis: Compare User feedback on UX with UX Goals and refining the conceptual model. 
 
-At the end of this phase, one of the chosen concepts should be picked to progress onto the next phase. This may be based on the success of the low fidelity prototype during interviews and testing, or the concept which the team would be most interested in pursuing.
+At the end of this phase, one of the chosen concepts should be picked to progress onto the next phase. This may be based on the success of the low fidelity prototype during interviews and testing or the concept which the team would be most interested in pursuing.
 
 Time permitting, development should be started on the concept of choice.
 
 #### Phase 3: Iteration of prototype and Heuristic Evaluation (Week 11)
 
-The goal of this phase will be to create an initial working version of the chosen concept from the previous phase. The technical requirements from Phase 1 should be revised based on any new information. This medium to high fidelity prototype should be based on the low fidelity prototype from Phase 2, incorporate any changes required learned from showing the prototype to the target audience.
+The goal of this phase will be to create an initial working version of the chosen concept from the previous phase. The technical requirements of Phase 1 should be revised based on any new information. This medium to high fidelity prototype should be based on the low fidelity prototype from Phase 2, incorporate any changes required learned from showing the prototype to the target audience.
 
 Details of how this phase should be carried out will depend on the concept chosen.
 
@@ -277,7 +277,7 @@ Capabilities needed
 
 [6]	“World Population Clock: 7.6 Billion People (2018) - Worldometers.” [Online]. Available: http://www.worldometers.info/world-population/. [Accessed: 07-Sep-2018].
 
-[7]	T. Kaya and H. Bicen, “The effects of social media on students’ behaviors; Facebook as a case study,” Comput. Hum. Behav., vol. 59, pp. 374–379, Jun. 2016.
+[7]	T. Kaya and H. Bicen, “The effects of social media on students’ behaviours; Facebook as a case study,” Comput. Hum. Behav., vol. 59, pp. 374–379, Jun. 2016.
 
 [8]	G. S. O’Keeffe, K. Clarke-Pearson, and C. on C. and Media, “The Impact of Social Media on Children, Adolescents, and Families,” Pediatrics, vol. 127, no. 4, pp. 800–804, Apr. 2011.
 
