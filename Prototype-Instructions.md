@@ -1,6 +1,6 @@
 # InvisionApp Protoype
 
-![Open prototype here.](https://projects.invisionapp.com/share/C6OMGSSHXWJ#/screens/326028443_Login)
+[Open prototype here.](https://projects.invisionapp.com/share/C6OMGSSHXWJ#/screens/326028443_Login)
 
 Note that the functional prototype should start immediately after 'Login with Instagram' is clicked in the InvisionApp prototype. One should also move back to the InvisionApp prototype after the survey questions have been answered in the functional prototype. These haven't been linked as the InvisionApp prototype is usually quite slow to open.
 
@@ -18,7 +18,7 @@ To install the functional prototype on your local machine, first clone this repo
 git clone https://github.com/deco3500-2018/social-media.git
 ```
 
-Then install Node and NPM using nvm by following the instructions on ![this page](https://github.com/creationix/nvm):
+Then install Node and NPM using nvm by following the instructions on [this page)(https://github.com/creationix/nvm):
 
 *Make sure you have python 2.7 installed.*
 
