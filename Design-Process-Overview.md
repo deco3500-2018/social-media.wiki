@@ -82,6 +82,9 @@ We conducted user testing using invisionapp and gathered the following feedback:
 
 In conclusion, we found that the overall layout was intuitive and the site was relatively easy to navigate due to the straightforward workflow. Having said that, some minor amendments would simplify the site’s content and design, thereby enhancing the overall user experience.
 
+#### Development of functional prototype
+
+A functional prototype was written as a Node server hosting a web application containing the survey questions, and screen for showing recommendations. The server uses a MySQL database for storage of survey results, and queries from this same database to find recommendations for accounts which are the most 'harmful'. As the Instagram scraper API which was originally played with was in Python, the Node server calls a Python script to login to Instagram and retrieve account information. This includes finding a user's followers during login, and finding a particular user's posts, likes and post frequency in the recommendations page.
 
 ### Final Touch Up
 
