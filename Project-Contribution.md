@@ -1,6 +1,18 @@
 ## What has been done for this Project by each member individually
 
 ### Darren Fu 
+- Team Lead
+- Preliminary Research earlier in the semester
+- Wrote Domain/Problem Space, Existing Solutions, Plan of Work, edited proposal
+- 4 user research interviews
+- Interview summary through affinity diagram
+- Initial survey through Amazon Mechanical Turk
+- Data analysis of survey results in Excel
+- Found and worked on Python script for scraping data from Instagram
+- Front and backend for functional prototype
+- Facebook screens for InvisionApp prototype
+- Refined conference poster
+- Contributions to wiki and Design Process Overview
 
 ### Tan Zhi Heng (Eugene)
 - Team Contract Writing Contributions
