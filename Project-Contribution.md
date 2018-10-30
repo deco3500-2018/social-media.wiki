@@ -2,6 +2,7 @@
 
 ### Darren Fu 
 - Team Lead
+- Contributed to team contract
 - Preliminary Research earlier in the semester
 - Wrote Domain/Problem Space, Existing Solutions, Plan of Work, edited proposal
 - 4 user research interviews
