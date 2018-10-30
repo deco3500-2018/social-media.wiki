@@ -1,4 +1,4 @@
-## What has been for this Project by each member individually
+## What has been done for this Project by each member individually
 
 ### Darren Fu 
 
