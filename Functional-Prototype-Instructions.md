@@ -1,3 +1,7 @@
+# Getting Access to the Functional Prototype
+
+There is a hosted version of the prototype which may be started on request. Contact Darren for a link to this.
+
 # Installing the Functional Prototype
 
 To install the functional prototype on your local machine, first clone this repository onto your computer. These instructions assume you're on a Mac or Linux machine.
@@ -41,7 +45,13 @@ module.exports = config;
 
 In `server/python`, create a file called `login.config` and inside it put the login details to an Instagram account. It is highly recommended that you use the details for a test account.
 
+*You will need a `python/credentials.json` file before starting the server. Please contact Darren for help with this.*
 
+Start the server by using `npm start` inside `/server`.
 
 
 # Using the Functional Prototype
+
+Once the server has been started, the prototype may be opened by navigating to `localhost` in a web browser on the same computer. The initial screen presented will be a login screen, where the name of a public Instagram account is expected. A known working example is `natgeo`.
+
+After login, you will be prompted to answer 4 questions about your well-being on Instagram. The prototype will not respond after clicking a response for the final question. After answering all 4 questions, navigate to `localhost/recommendations` to see a list of recommendations of which accounts should be unfollowed. These recommendations are generated based on the dummy information in `dummy-data/InstagramEmotions.sql` and the questions about well-being you just answered.
