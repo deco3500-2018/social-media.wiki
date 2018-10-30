@@ -31,5 +31,21 @@
 - Contribution to Overall Wiki and Wiki Sidebar
 
 ### Phoebe Bishop
+- Contributed to team contract
+- Preliminary Research earlier in the semester
+- Involved in Stand Up 1
+- Involved in Stand Up 2
+- Created and designed all pages for the low fidelity prototype with microsoft word
+- Contributed to the conference poster
+- Edited and printed conference poster
+- Wrote interview questions for low fidelity prototype
+- Worked on and contributed to finalising both medium and high fidelity
+- User testing for low fidelity prototype
+- Wrote user tasks for medium fidelity prototype
+- User testing for medium fidelity protoype
+- Wrote up survey questions for medium fidelity prototype
+- User testing for high fidelity protoype
+- Contibuted to readme.md
+- Contributed to overall wiki
 
 ### Nicholas
