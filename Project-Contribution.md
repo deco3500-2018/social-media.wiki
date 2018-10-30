@@ -5,11 +5,12 @@
 ### Tan Zhi Heng (Eugene)
 - Team Contract Writing Contributions
 - Project Proposal Report Writing
-- Stand Up 1
-- Stand Up 2
-- Design and Create Medium and High Fidelity Prototype with Adobe Illustrator and Invision App
-- Poster Design
-- Brochure Design and Printing
+- Involved in Stand Up 1
+- Involved in Stand Up 2
+- Designed and Created Medium and High Fidelity Prototype with Adobe Illustrator and Invision App
+- Designed the Conference Poster
+- Designed the Poster and Printed
+- Helped in the Prototype Showcase - Setup and Pitch
 - User Testing for Low Fidelity Prototype
 - User Testing for Medium Fidelity Prototype
 - User Testing for High Fidelity Prototype
