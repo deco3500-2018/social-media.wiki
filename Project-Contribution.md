@@ -42,10 +42,10 @@
 - Worked on and contributed to finalising both medium and high fidelity
 - User testing for low fidelity prototype
 - Wrote user tasks for medium fidelity prototype
-- User testing for medium fidelity protoype
+- User testing for medium fidelity prototype
 - Wrote up survey questions for medium fidelity prototype
-- User testing for high fidelity protoype
-- Contibuted to readme.md
+- User testing for high fidelity prototype
+- Contributed to readme.md
 - Contributed to overall wiki
 
 ### Nicholas
