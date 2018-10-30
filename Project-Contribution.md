@@ -27,6 +27,8 @@
 - User Testing for Low Fidelity Prototype
 - User Testing for Medium Fidelity Prototype
 - User Testing for High Fidelity Prototype
+- Contribution to readme.md
+- Contribution to Overall Wiki and Wiki Sidebar
 
 ### Phoebe Bishop
 
