@@ -48,17 +48,18 @@
 - Contributed to readme.md
 - Contributed to overall wiki
 
-### Nicholas
+### Nicholas Quek
 
 - Contributed to team contract
 - Project Proposal Report Writing
 - Involved in Stand Up 1
 - Involved in Stand Up 2
-- Contributed to Medium and High Fidelity Prototype with Adobe Illustrator
-- Vetted and edited Conference Brochure
-- Vetted and printed Conference Poster
+- Contributed to medium and high fidelity prototype with Adobe Illustrator
+- Drafted survey questions for medium and high fidelity prototype
+- Vetted and edited conference brochure
+- Vetted and printed conference poster
 - Helped in the Prototype Showcase - Setup and Pitch
-- User Testing for Low Fidelity Prototype
-- User Testing for Medium Fidelity Prototype
-- User Testing for High Fidelity Prototype
+- User Testing for low fidelity prototype
+- User Testing for medium fidelity prototype
+- User Testing for high fidelity prototype
 - Contribution to readme.md
