@@ -49,3 +49,16 @@
 - Contributed to overall wiki
 
 ### Nicholas
+
+- Contributed to team contract
+- Project Proposal Report Writing
+- Involved in Stand Up 1
+- Involved in Stand Up 2
+- Contributed to Medium and High Fidelity Prototype with Adobe Illustrator
+- Vetted and edited Conference Brochure
+- Vetted and printed Conference Poster
+- Helped in the Prototype Showcase - Setup and Pitch
+- User Testing for Low Fidelity Prototype
+- User Testing for Medium Fidelity Prototype
+- User Testing for High Fidelity Prototype
+- Contribution to readme.md
